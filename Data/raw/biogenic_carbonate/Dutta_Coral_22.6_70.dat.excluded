@@ -1,0 +1,19 @@
+# REFERENCE: Dutta K., Bhushan R., Somayajulu B.L.K.. ΔR Correction Values for the Northern Indian Ocean. Radiocarbon. 2001;43(2A):483-488.
+# LABEL: Dutta_Coral_22.6_70
+# TYPE: Coral
+# SPECIES: Favia speciosa
+# LOCATION: Pirotan Island, Gulf of Kutch, India
+# LATITUDE: 22.6
+# LONGITUDE: 70.0
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Dutta et al. (2001)
+# DOI: 10.1017/S0033822200038376
+#
+# NOTE: Excluded from synthesis CSV build — renamed to *.dat.excluded so
+# NOTE:   compile_delc14_biogenic_carbonate.py (glob *.dat) skips this file.
+# NOTE: 1950 and 1953 duplicate Bhushan_Coral_22.6_70.dat (primary Pirotan archive).
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1953.0 -53.0 6.0 0
+1950.0 -60.0 6.0 0

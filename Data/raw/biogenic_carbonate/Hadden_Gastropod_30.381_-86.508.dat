@@ -1,0 +1,18 @@
+# REFERENCE: Hadden C.S., Cherkinsky A.. <sup>14</sup>C Variations in Pre-Bomb Nearshore Habitats of the Florida Panhandle, USA. Radiocarbon. 2015;57(3):469-479.
+# LABEL: Hadden_Gastropod_30.381_-86.508
+# TYPE: Gastropod
+# SPECIES: Strombus alatus
+# LOCATION: Northern Gulf of Mexico, Florida panhandle, USA
+# LATITUDE: 30.381
+# LONGITUDE: -86.508
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Hadden and Cherkinsky (2015)
+# DOI: 10.2458/azu_rc.57.18353
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1941.0 -117.9 2.4 0
+1941.0 -119.2 2.5 0
+1941.0 -127.4 2.5 0
+1941.0 -122.9 2.5 0
+1941.0 -131.7 2.5 0

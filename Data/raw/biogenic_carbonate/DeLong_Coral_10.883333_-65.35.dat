@@ -1,0 +1,61 @@
+# REFERENCE: DeLong K.L., Kilbourne K.H., Guilderson T.P., Wagner A.J., Slowey N., Palmer K., Hajdas I.. New and old coral radiocarbon records revisited for the subtropical and tropical Atlantic Ocean. Radiocarbon. 2025;67(3):487-512.
+# LABEL: DeLong_Coral_10.883333_-65.35
+# TYPE: Coral
+# SPECIES: Orbicella faveolata
+# LOCATION: Isla Tortuga, Venezuela
+# LATITUDE: 10.883333
+# LONGITUDE: -65.35
+# DEPTH_AS_STATED: -2
+# DEPTH: -2
+# SOURCE: DeLong et al. (2025)
+# DOI: 10.1017/RDC.2025.5
+# NOTE: Transcribed from NOAA/WDS Paleoclimatology study 39759 (https://www.ncei.noaa.gov/access/paleo-search/study/39759).
+# NOTE: Data file delong2024-tor96-1.txt; dataset DOI 10.25921/53zm-gk19.
+#
+# NOTE: ALL DATA ROWS BELOW ARE COMMENTED OUT (file retained; series not used in synthesis).
+# NOTE: Reason — author-side transcription error in TOR96-1 Δ14C (Isla Tortuga / core TOR96-1).
+# NOTE: Evidence:
+# NOTE:   (1) Paper supplementary Appendices Table 5 and NOAA delong2024-tor96-1.txt are identical
+# NOTE:       and both contain the error (our .dat was a faithful copy of NOAA, not a local typo).
+# NOTE:   (2) Visible flag: year 1946 has Δ14C = +105.3 ± 3.5 (same as 1995 bomb-era value) while
+# NOTE:       F14C = 0.943 is a normal pre-bomb fraction modern (~−50‰), so the Δ14C cell is wrong.
+# NOTE:   (3) Stronger: the entire TOR96-1 Δ14C ± σ column matches West Flower Garden Bank WFG1
+# NOTE:       (Appendices Table 1) row-for-row from the top (e.g. TOR96 1995 = WFG1 1989 = 105.3±3.5,
+# NOTE:       TOR96 1993 = WFG1 1987 = 112.0±3.8, … through TOR96 1947 = WFG1 1944 = −47.2±2.7);
+# NOTE:       TOR96 F14C and lab codes do NOT match WFG1, so the Δ14C column appears pasted from WFG1.
+# NOTE:   (4) Boca de Medio (BM98/1, our DeLong_Coral_11.9167_-66.6.dat) is unaffected and kept.
+# NOTE: Branwen Williams (BW) removed this record from the revised carbonate compilation for that
+# NOTE: reason; she is in touch with the DeLong et al. authors and they will let us know when they
+# NOTE: update the NOAA archive. Re-enable rows (and recompile) only after that corrected archive.
+# NOTE: NOAA Site_Name also mislabels this file as "Boca de Medio Island (TOR96-1)"; LOCATION here
+# NOTE: is Isla Tortuga per the paper (separate from BM98/1).
+#
+# DATE DELC14 DELC14UNC DELC14QC
+# 1995.0 105.3 3.5 0
+# 1993.0 112.0 3.8 0
+# 1991.0 119.7 3.6 0
+# 1989.0 127.5 3.6 0
+# 1987.0 128.5 3.6 0
+# 1985.0 134.0 3.6 0
+# 1983.0 147.7 3.3 0
+# 1981.0 159.9 3.3 0
+# 1979.0 150.4 3.3 0
+# 1977.0 153.6 3.3 0
+# 1975.0 137.6 3.0 0
+# 1973.0 106.7 2.9 0
+# 1971.0 78.5 3.1 0
+# 1969.0 18.1 2.9 0
+# 1967.0 -17.0 2.8 0
+# 1965.0 -34.4 2.8 0
+# 1963.0 -44.5 2.4 0
+# 1959.0 -53.8 3.0 0
+# 1957.0 -51.3 2.7 0
+# 1955.0 -52.8 3.0 0
+# 1954.0 -48.1 2.5 0
+# 1953.0 -49.3 2.7 0
+# 1952.0 -59.0 2.7 0
+# 1951.0 -51.7 3.0 0
+# 1950.0 -51.4 3.5 0
+# 1948.0 -50.8 3.1 0
+# 1947.0 -47.2 2.7 0
+# 1946.0 105.3 3.5 100

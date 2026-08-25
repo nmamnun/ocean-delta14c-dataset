@@ -1,0 +1,14 @@
+# REFERENCE: Dutta K., Bhushan R., Somayajulu B.L.K.. ΔR Correction Values for the Northern Indian Ocean. Radiocarbon. 2001;43(2A):483-488.
+# LABEL: Dutta_Gastropod_9.2_78.7
+# TYPE: Gastropod
+# SPECIES: Cypraea sp.
+# LOCATION: Mandapam, Tamil Nadu, India
+# LATITUDE: 9.2
+# LONGITUDE: 78.7
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Dutta et al. (2001)
+# DOI: 10.1017/S0033822200038376
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1953.0 -62.0 4.0 0

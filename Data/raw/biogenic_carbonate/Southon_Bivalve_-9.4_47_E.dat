@@ -1,0 +1,14 @@
+# REFERENCE: Southon J., Kashgarian M., Fontugne M., Metivier B., W-S Yim W.. Marine Reservoir Corrections for the Indian Ocean and Southeast Asia. Radiocarbon. 2002;44(1):167-180.
+# LABEL: Southon_Bivalve_-9.4_47_E
+# TYPE: Bivalve
+# SPECIES: Gafrarium pectinatum
+# LOCATION: Mahe, Seychelles
+# LATITUDE: -9.4
+# LONGITUDE: 47.0
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Southon et al. (2002)
+# DOI: 10.1017/S0033822200064778
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1878.0 -66.7 7.2 0

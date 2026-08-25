@@ -1,0 +1,88 @@
+# REFERENCE: Raj H., Bhushan R.. Spatial and temporal changes in bomb radiocarbon in the northern Indian Ocean. Journal of Environmental Radioactivity. 2021;237:106680.
+# NOTE: DATE/DELC14 digitized from figure (Raj and Bhushan 2021, Fig. 2), not from data tables.
+# NOTE: Northern Andaman series only (red circles); Southern Bay of Bengal (black squares)
+# NOTE: and Lakshadweep (blue diamonds) are separate series in the same figure.
+# NOTE: Values taken from red circle marker centers only; elongated line segments excluded.
+# NOTE: Axis calibration anchored to published values (1957: -47 per mil; 1971 peak: 176 per mil).
+# LABEL: Raj_Bhushan_Coral_13.39_93.02
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Landfall Island, northern Andaman Islands, India
+# LATITUDE: 13.39
+# LONGITUDE: 93.02
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.3
+# SOURCE: Raj and Bhushan (2021); Raj et al. (2020)
+# DOI: 10.1016/j.jenvrad.2021.106680
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1948.0 -36.1 8.0 0
+1948.7 -38.8 8.0 0
+1949.8 -52.7 8.0 0
+1950.8 -39.7 8.0 0
+1951.9 -44.3 8.0 0
+1952.9 -49.7 8.0 0
+1953.8 -52.0 8.0 0
+1954.4 -53.8 8.0 0
+1955.1 -47.0 8.0 0
+1956.1 -46.5 8.0 0
+1957.1 -47.0 8.0 0
+1958.1 -44.7 8.0 0
+1959.2 -32.9 8.0 0
+1960.2 -26.5 8.0 0
+1961.3 -11.1 8.0 0
+1962.3 -5.2 8.0 0
+1963.3 7.5 8.0 0
+1964.4 14.3 8.0 0
+1965.5 58.4 8.0 0
+1966.5 66.6 8.0 0
+1967.5 117.4 8.0 0
+1968.6 156.9 8.0 0
+1969.6 117.9 8.0 0
+1970.7 145.5 8.0 0
+1971.7 176.0 8.0 0
+1972.8 146.1 8.0 0
+1973.8 142.0 8.0 0
+1974.9 157.5 8.0 0
+1975.9 150.6 8.0 0
+1977.0 138.4 8.0 0
+1978.0 138.4 8.0 0
+1979.1 152.7 8.0 0
+1980.1 136.6 8.0 0
+1981.1 134.7 8.0 0
+1982.2 121.3 8.0 0
+1983.2 139.1 8.0 0
+1984.2 112.5 8.0 0
+1985.3 112.5 8.0 0
+1986.0 111.6 8.0 0
+1986.7 110.7 8.0 0
+1987.5 108.8 8.0 0
+1988.6 98.4 8.0 0
+1989.5 109.3 8.0 0
+1990.4 80.2 8.0 0
+1991.4 80.2 8.0 0
+1992.8 78.9 8.0 0
+1993.5 80.7 8.0 0
+1994.8 72.4 8.0 0
+1996.9 69.8 8.0 0
+1997.5 65.3 8.0 0
+1998.9 90.5 8.0 0
+2001.1 52.5 8.0 0
+2002.0 58.4 8.0 0
+2003.0 67.5 8.0 0
+2005.7 48.4 8.0 0
+2007.8 41.1 8.0 0
+2008.5 43.0 8.0 0
+2009.3 41.1 8.0 0
+2010.3 41.1 8.0 0
+2011.4 60.5 8.0 0
+2012.1 40.2 8.0 0
+2012.7 38.4 8.0 0
+2013.4 39.8 8.0 0
+2014.6 30.7 8.0 0
+2015.6 32.1 8.0 0
+2016.7 29.4 8.0 0
+2017.7 31.6 8.0 0
+2018.8 20.7 8.0 0
+2019.8 19.4 8.0 0
+2020.5 23.5 8.0 0

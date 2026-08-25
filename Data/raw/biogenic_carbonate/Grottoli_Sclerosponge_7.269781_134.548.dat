@@ -1,0 +1,27 @@
+# REFERENCE: Grottoli A.G., Adkins J.F., Panero W.R., Reaman D.M., Moots K.. Growth rates, stable oxygen isotopes (<i>δ</i><sup>18</sup>O), and strontium (Sr/Ca) composition in two species of Pacific sclerosponges (<i>Acanthocheatetes wellsi</i> and <i>Astrosclera willeyana</i>) with <i>δ</i><sup>18</sup>O calibration and application to paleoceanography. Journal of Geophysical Research: Oceans. 2010;115(C6).
+# LABEL: Grottoli_Sclerosponge_7.269781_134.548
+# TYPE: Sclerosponge
+# SPECIES: Acanthocheatetes wellsi and Astrosclera willeyana
+# LOCATION: Palau, western Pacific
+# LATITUDE: 7.269781
+# LONGITUDE: 134.548
+# DEPTH_AS_STATED: -17
+# DEPTH: -17.0
+# SOURCE: Grottoli et al. (2010)
+# DOI: 10.1029/2009JC005586
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2001.58 78.209 -999.9 0
+1993.74 94.8 -999.9 0
+1986.591 111.492 -999.9 0
+1979.184 135.516 -999.9 0
+1972.034 121.426 -999.9 0
+1964.272 65.0 -999.9 0
+1956.616 -38.182 -999.9 0
+1954.3 -52.647 -999.9 0
+1954.081 -48.825 -999.9 0
+1952.988 -59.748 -999.9 0
+1951.895 -55.883 -999.9 0
+1950.437 -58.445 -999.9 0
+1949.328 -59.056 -999.9 0
+1945.597 -57.31 -999.9 0

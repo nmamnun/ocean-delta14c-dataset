@@ -1,0 +1,17 @@
+# REFERENCE: Oliveira MI, Carvalho C, Macario K, Evangelista H, Lamounier S, Hammerschlag I. Marine Reservoir Corrections for the Brazilian Northern Coast Using Modern Corals. Radiocarbon. 2019;61(2):587-597.
+# NOTE: Sparse MRE subsamples only (5 AMS dates total); not a continuous bomb curve.
+# NOTE: 14C ages from Table 2 / IntChron profile MR_D2069 (https://intchron.org/doi/10.1017/RDC.2018.145).
+# NOTE: Sample S1; U/Th age 1934±3 AD (Table 2).
+# NOTE: Δ14C derived from conventional 14C age (yr BP) and calendar year (Stuiver & Polach 1977; λ=1/8267 yr).
+# LABEL: Oliveira_Coral_-12.87_-38.52
+# TYPE: Coral
+# SPECIES: Siderastrea stellata
+# LOCATION: Pedra Alva reef, Todos os Santos Bay, Brazil
+# LATITUDE: -12.87
+# LONGITUDE: -38.52
+# DEPTH: -10.0
+# SOURCE: Oliveira et al. (2019)
+# DOI: 10.1017/RDC.2018.145
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1934.5 -41.7 3.0 0

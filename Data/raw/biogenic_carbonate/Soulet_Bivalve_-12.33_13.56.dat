@@ -1,0 +1,14 @@
+# REFERENCE: Soulet G., Maestrati P., Gofas S., Bayon G., Dewilde F., Labonne M., Dennielou B., Ferraton F., Siani G.. Marine reservoir ages for coastal West Africa. Geochronology. 2023;5(2):345-359.
+# LABEL: Soulet_Bivalve_-12.33_13.56
+# TYPE: Bivalve
+# SPECIES: Bucardium ringens
+# LOCATION: Lobito, Bay of Lobito, near the peninsula, Angola
+# LATITUDE: -12.33
+# LONGITUDE: 13.56
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Soulet et al. (2023)
+# DOI: 10.5194/gchron-5-345-2023
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1910.0 -75.917 -0.01 0

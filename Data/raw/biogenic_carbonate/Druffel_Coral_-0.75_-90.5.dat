@@ -1,0 +1,23 @@
+# REFERENCE: Druffel E.R.M., Griffin S.. Large variations of surface ocean radiocarbon: Evidence of circulation changes in the southwestern Pacific. Journal of Geophysical Research: Oceans. 1993;98(C11):20249-20259.
+# LABEL: Druffel_Coral_-0.75_-90.5
+# TYPE: Coral
+# SPECIES: Pavona clavus
+# LOCATION: Santa Cruz Island, Galapagos, Ecuador
+# LATITUDE: -0.75
+# LONGITUDE: -90.5
+# DEPTH_AS_STATED: ≤10
+# DEPTH: -5.0
+# SOURCE: Druffel and Griffin (1993)
+# DOI: 10.1029/93JC02113
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1982.0 80.0 4.0 0
+1981.0 46.0 4.0 0
+1980.0 38.0 4.0 0
+1979.0 54.0 4.0 0
+1978.0 24.0 4.0 0
+1977.0 63.0 4.0 0
+1976.0 68.0 4.0 0
+1975.0 39.0 4.0 0
+1974.0 36.0 4.0 0
+1973.0 28.0 4.0 0

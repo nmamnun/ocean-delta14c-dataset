@@ -1,0 +1,17 @@
+# REFERENCE: Konishi K, Tanaka T, Sakanoue M, Johannes RE, Gomez ED, Marsh JA Jr, Tsuda RT, Birkeland CE, Buddemeier RW. Secular variation of radiocarbon concentration in seawater: sclerochronological approach. In: Gomez ED, editor. Proceedings of the Fourth International Coral Reef Symposium, Volume 1. Manila: Marine Sciences Center, University of the Philippines; 1981. p. 181-185.
+# LABEL: Konishi_Coral_7_158.2
+# TYPE: Coral
+# SPECIES: Porites lutea
+# LOCATION: Ponape (Pohnpei), Caroline Islands, Pacific
+# LATITUDE: 7.0
+# LONGITUDE: 158.2
+# DEPTH_AS_STATED: near surface
+# DEPTH: -10.0
+# SOURCE: Konishi et al. (1981)
+# DOI: Konishi, K., Tanaka, T., Sakanoue, M., Johannes, R. E., Gomez, E. D., Marsh, J. A., Jr., Tsuda, R. T., Birkeland, C. E., & Buddemeier, R. E. (1981). Secular variation of radiocarbon concentration in seawater: Sclerochronological approach.
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1980.0 132.0 -999.9 0
+1978.0 130.0 -999.9 0
+1974.0 121.0 -999.9 0
+1972.0 107.0 -999.9 0

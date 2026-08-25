@@ -1,0 +1,14 @@
+# REFERENCE: Guilderson T.P., Cole J.E., Southon J.R.. Pre-Bomb Δ<sup>14</sup>C Variability and the Suess Effect in Cariaco Basin Surface Waters as Recorded in Hermatypic Corals. Radiocarbon. 2005;47(1):57-65.
+# LABEL: Guilderson_Coral_11.383_-63.133
+# TYPE: Coral
+# SPECIES: Siderastrea siderea
+# LOCATION: Los Testigos, Venezuela, Caribbean
+# LATITUDE: 11.383
+# LONGITUDE: -63.133
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Guilderson et al. (2005)
+# DOI: 10.1017/S003382220005219X
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1945.405 -54.3 3.3 0

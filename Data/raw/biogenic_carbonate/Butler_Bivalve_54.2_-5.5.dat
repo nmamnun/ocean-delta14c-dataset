@@ -1,0 +1,37 @@
+# REFERENCE: Butler PG, Scourse JD, Richardson CA, Wanamaker AD, Bryant CL, Bennell J. Continuous marine radiocarbon reservoir calibration and the 13C Suess effect in the Irish Sea: Results from the first multi-centennial shell-based marine master chronology. Earth and Planetary Science Letters. 2009;279(3-4):230-241.
+# LABEL: Butler_Bivalve_54.2_-5.5
+# TYPE: Bivalve
+# SPECIES: Arctica islandica
+# LOCATION: Irish Sea (Isle of Man)
+# LATITUDE: 54.2
+# LONGITUDE: -5.5
+# DEPTH: -55.0
+# SOURCE: Butler et al. (2009)
+# DOI: 10.1016/j.epsl.2008.12.043
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1709.0 -37.2 4.1 0
+1785.0 -36.8 4.3 0
+1786.0 -40.2 4.1 0
+1788.0 -38.8 4.1 0
+1794.0 -43.0 4.3 0
+1807.0 -36.2 4.1 0
+1807.0 -33.5 4.1 0
+1814.0 -39.1 4.3 0
+1834.0 -37.0 4.3 0
+1838.0 -31.8 4.1 0
+1838.0 -42.8 4.1 0
+1840.0 -43.2 4.1 0
+1846.0 -37.9 4.1 0
+1853.0 -43.7 4.0 0
+1862.0 -34.8 4.1 0
+1875.0 -36.2 4.1 0
+1882.0 -34.6 4.1 0
+1888.0 -39.6 4.1 0
+1889.0 -38.8 4.1 0
+1893.0 -43.4 4.3 0
+1897.0 -44.2 4.0 0
+1899.0 -32.4 4.1 0
+1906.0 -41.8 4.1 0
+1906.0 -44.8 4.0 0
+1913.0 -38.4 4.1 0

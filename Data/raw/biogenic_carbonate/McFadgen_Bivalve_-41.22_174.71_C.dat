@@ -1,0 +1,14 @@
+# REFERENCE: McFadgen B.G., Manning M.R.. Calibrating New Zealand Radiocarbon Dates of Marine Shells. Radiocarbon. 1990;32(2):229-232.
+# LABEL: McFadgen_Bivalve_-41.22_174.71_C
+# TYPE: Bivalve
+# SPECIES: Chione stutchburyi
+# LOCATION: Cook Strait region, New Zealand
+# LATITUDE: -41.22
+# LONGITUDE: 174.71
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: McFadgen and Manning (1990)
+# DOI: 10.1017/S0033822200040194
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1954.0 -48.0 6.0 0

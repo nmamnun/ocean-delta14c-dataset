@@ -1,0 +1,26 @@
+# REFERENCE: Frenkel M.M., LaVigne M., Miller H.R., Hill T.M., McNichol A., Gaylord M.L.. Quantifying bamboo coral growth rate nonlinearity with the radiocarbon bomb spike: A new model for paleoceanographic chronology development. Deep Sea Research Part I: Oceanographic Research Papers. 2017;125:26-39.
+# LABEL: Frenkel_Coral_37.374_-123.416
+# TYPE: Coral
+# SPECIES: Isidella
+# LOCATION: California Current, central California coast, USA
+# LATITUDE: 37.374
+# LONGITUDE: -123.416
+# DEPTH_AS_STATED: -839
+# DEPTH: -839.0
+# SOURCE: Frenkel et al. (2017)
+# DOI: 10.1016/j.dsr.2017.04.006
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1996.0 50.53 0.1 0
+1970.0 65.69 0.15 0
+1966.0 57.93 0.14 0
+1962.0 37.83 0.09 0
+1961.0 4.42 0.01 0
+1960.0 -51.53 0.13 0
+1958.0 -65.41 0.16 0
+1956.0 -93.95 0.34 0
+1955.0 -92.17 0.25 0
+1953.0 -88.61 0.29 0
+1951.0 -98.93 0.34 0
+1949.0 -93.34 0.28 0
+1948.0 -92.9 0.28 0

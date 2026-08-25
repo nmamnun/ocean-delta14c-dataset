@@ -1,0 +1,15 @@
+# REFERENCE: Paterne M., Michel E., Héros V.. Variability of marine 14C reservoir ages in the Southern Ocean highlighting circulation changes between 1910 and 1950. Earth and Planetary Science Letters. 2019;511:99-104.
+# NOTE: Δ14C from Paterne et al. (2019) Table 1 sample GX19205 (Tm*, 490 m); original value in Berkman & Forman (1996).
+# LABEL: Paterne_Bivalve_-78.5_-164.333
+# TYPE: Bivalve
+# SPECIES: Thracia meridionalis
+# LOCATION: Ross Sea, Antarctica
+# LATITUDE: -78.5
+# LONGITUDE: -164.333
+# DEPTH_AS_STATED: -490
+# DEPTH: -490.0
+# SOURCE: Berkman and Forman (1996); Paterne et al. (2019)
+# DOI: 10.1016/j.epsl.2019.01.029
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1935.0 -145.5 6.4 0

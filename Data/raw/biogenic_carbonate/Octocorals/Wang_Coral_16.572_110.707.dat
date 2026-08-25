@@ -1,0 +1,31 @@
+# REFERENCE: Wang H., Zhou X., Dang H., Watling L., Jian Z.. Radiocarbon-based ages and growth rates of cold-water bamboo corals in the South China Sea. Deep Sea Research Part I: Oceanographic Research Papers. 2024;208:104323.
+# LABEL: Wang_Coral_16.572_110.707
+# TYPE: Coral
+# SPECIES: Keratoisididae Adinisis
+# LOCATION: South China Sea
+# LATITUDE: 16.572
+# LONGITUDE: 110.707
+# DEPTH_AS_STATED: -1405
+# DEPTH: -1405.0
+# SOURCE: Wang et al. (2024)
+# DOI: 10.1016/j.dsr.2024.104323
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2014.0 8.76 3.8 0
+1999.0 54.99 3.97 0
+1984.0 92.42 4.12 0
+1983.0 89.7 4.11 0
+1983.0 84.29 4.08 0
+1972.0 76.22 4.05 0
+1970.0 69.54 4.03 0
+1967.0 56.31 3.98 0
+1964.0 18.85 3.84 0
+1957.0 -52.12 3.57 0
+1954.0 -81.16 3.46 0
+1942.0 -84.59 3.45 0
+1937.0 80.24 4.07 0
+1933.0 -81.16 3.46 0
+1919.0 -89.14 3.43 0
+1914.0 -80.02 3.47 0
+1886.0 -92.53 3.42 0
+1840.0 -88.0 3.44 0

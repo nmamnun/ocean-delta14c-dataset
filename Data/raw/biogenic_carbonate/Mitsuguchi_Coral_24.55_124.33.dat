@@ -1,0 +1,16 @@
+# REFERENCE: Mitsuguchi T., Hirota M., Group P.L.A.D., Yamazaki A., Watanabe T., Yamano H.. Post-bomb coral Δ14C record from Iki Island, Japan: possible evidence of oceanographic conditions on the northern East China Sea shelf. Geo-Marine Letters. 2016;36(5):371-377.
+# LABEL: Mitsuguchi_Coral_24.55_124.33
+# TYPE: Coral
+# SPECIES: Porites lutea
+# LOCATION: Ishigaki Island, Ryukyu Islands, Japan
+# LATITUDE: 24.55
+# LONGITUDE: 124.33
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Mitsuguchi et al. (2016)
+# DOI: 10.1007/s00367-016-0456-4
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1983.2 150.3 2.9 0
+1977.7 165.3 2.9 0
+1975.7 164.6 2.9 0

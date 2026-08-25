@@ -1,0 +1,14 @@
+# REFERENCE: Berkman P.A., Forman S.L.. Pre‐bomb radiocarbon and the reservoir correction for calcareous marine species in the Southern Ocean. Geophysical Research Letters. 1996;23(4):363-366.
+# LABEL: Berkman_Bivalve_-74.7_164.117
+# TYPE: Bivalve
+# SPECIES: Adamussum colbecki
+# LOCATION: Cape Bernacchi, McMurdo Sound, Antarctica
+# LATITUDE: -74.7
+# LONGITUDE: 164.117
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Berkman and Forman (1996)
+# DOI: 10.1029/96GL00151
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1995.0 -110.4 8.1 0

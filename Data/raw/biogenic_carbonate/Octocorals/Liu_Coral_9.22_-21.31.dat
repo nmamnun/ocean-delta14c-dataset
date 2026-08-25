@@ -1,0 +1,21 @@
+# REFERENCE: Liu Q., Robinson L.F., Hendy E., Prokopenko M.G., Stewart J.A., Knowles T.D.J., Li T., Samperiz A.. Reinterpreting radiocarbon records in bamboo corals – New insights from the tropical North Atlantic. Geochimica et Cosmochimica Acta. 2023;348:296-308.
+# LABEL: Liu_Coral_9.22_-21.31
+# TYPE: Coral
+# SPECIES: Keratoisis
+# LOCATION: Central Atlantic seamounts (Liu et al. 2023)
+# LATITUDE: 9.22
+# LONGITUDE: -21.31
+# DEPTH_AS_STATED: -760
+# DEPTH: -760.0
+# SOURCE: Liu et al. (2023)
+# DOI: 10.1016/j.gca.2023.03.019
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2012.8 47.37 3.52 0
+2010.8 41.92 3.19 0
+2008.8 47.29 3.24 0
+2006.3 46.89 3.2 0
+2002.8 51.58 3.23 0
+1998.8 53.3 3.22 0
+1995.3 53.12 3.46 0
+1990.8 52.9 3.2 0

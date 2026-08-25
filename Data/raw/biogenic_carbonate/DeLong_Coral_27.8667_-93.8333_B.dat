@@ -1,0 +1,42 @@
+# REFERENCE: DeLong K.L., Kilbourne K.H., Guilderson T.P., Wagner A.J., Slowey N., Palmer K., Hajdas I.. New and old coral radiocarbon records revisited for the subtropical and tropical Atlantic Ocean. Radiocarbon. 2025;67(3):487-512.
+# LABEL: DeLong_Coral_27.8667_-93.8333_B
+# TYPE: Coral
+# SPECIES: Orbicella faveolata
+# LOCATION: West Flower Garden Bank, Gulf of Mexico
+# LATITUDE: 27.8667
+# LONGITUDE: -93.8333
+# DEPTH_AS_STATED: -20
+# DEPTH: -20
+# SOURCE: DeLong et al. (2025)
+# DOI: 10.1017/RDC.2025.5
+# NOTE: Transcribed from NOAA/WDS Paleoclimatology study 39759 (https://www.ncei.noaa.gov/access/paleo-search/study/39759).
+# NOTE: Data file delong2024-wfg.txt; dataset DOI 10.25921/53zm-gk19.
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1989.0 105.3 3.5 0
+1987.0 112.0 3.8 0
+1985.0 119.7 3.6 0
+1983.0 127.5 3.6 0
+1981.0 128.5 3.6 0
+1979.0 134.0 3.6 0
+1977.0 147.7 3.3 0
+1975.0 159.9 3.3 0
+1973.0 150.4 3.3 0
+1971.0 153.6 3.3 0
+1969.0 137.6 3.0 0
+1967.0 106.7 2.9 0
+1965.0 78.5 3.1 0
+1963.0 18.1 2.9 0
+1961.0 -17.0 2.8 0
+1959.0 -34.4 2.8 0
+1957.0 -44.5 2.4 0
+1955.0 -53.8 3.0 0
+1954.0 -51.3 2.7 0
+1953.0 -52.8 3.0 0
+1952.0 -48.1 2.5 0
+1951.0 -49.3 2.7 0
+1949.0 -59.0 2.7 0
+1948.0 -51.7 3.0 0
+1947.0 -51.4 3.5 0
+1946.0 -50.8 3.1 0
+1944.0 -47.2 2.7 0

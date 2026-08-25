@@ -1,0 +1,15 @@
+# REFERENCE: Guilderson T.P., Cole J.E., Southon J.R.. Pre-Bomb Δ<sup>14</sup>C Variability and the Suess Effect in Cariaco Basin Surface Waters as Recorded in Hermatypic Corals. Radiocarbon. 2005;47(1):57-65.
+# LABEL: Guilderson_Coral_10.9_-65.233
+# TYPE: Coral
+# SPECIES: Montastrea annularis
+# LOCATION: Isla Tortuga, Venezuela, Caribbean
+# LATITUDE: 10.9
+# LONGITUDE: -65.233
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Guilderson et al. (2005)
+# DOI: 10.1017/S003382220005219X
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1940.485 -51.9 3.3 0
+1906.39 -40.9 4.5 0

@@ -1,0 +1,51 @@
+# REFERENCE: DeLong K.L., Kilbourne K.H., Guilderson T.P., Wagner A.J., Slowey N., Palmer K., Hajdas I.. New and old coral radiocarbon records revisited for the subtropical and tropical Atlantic Ocean. Radiocarbon. 2025;67(3):487-512.
+# LABEL: DeLong_Coral_19.1383_-95.8083
+# TYPE: Coral
+# SPECIES: Orbicella faveolata
+# LOCATION: Santiaguillo Reef, Veracruz, Gulf of Mexico
+# LATITUDE: 19.1383
+# LONGITUDE: -95.8083
+# DEPTH_AS_STATED: -6
+# DEPTH: -6
+# SOURCE: DeLong et al. (2025)
+# DOI: 10.1017/RDC.2025.5
+# NOTE: Transcribed from NOAA/WDS Paleoclimatology study 39759 (https://www.ncei.noaa.gov/access/paleo-search/study/39759).
+# NOTE: Data file delong2024-91vc-7.txt; dataset DOI 10.25921/53zm-gk19.
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1980.0 146.3 3.5 0
+1978.0 164.6 3.9 0
+1976.0 158.7 3.6 0
+1974.0 157.1 3.6 0
+1972.0 143.9 3.6 0
+1970.0 136.9 4.3 0
+1968.0 130.0 3.5 0
+1966.0 97.6 3.4 0
+1964.0 46.8 3.6 0
+1962.0 2.0 3.1 0
+1960.0 -13.5 3.0 0
+1958.0 -42.0 3.0 0
+1955.0 -57.8 2.8 0
+1954.0 -51.1 2.8 0
+1953.0 -47.5 3.2 0
+1952.0 -54.8 3.2 0
+1951.0 -45.2 2.8 0
+1950.0 -53.6 2.8 0
+1949.0 -50.5 2.8 0
+1948.0 -52.0 3.1 0
+1947.0 -57.4 2.8 0
+1946.0 -53.3 2.7 0
+1941.0 -49.3 2.7 0
+1936.0 -50.1 2.5 0
+1931.0 -50.7 3.7 0
+1926.0 -47.5 3.1 0
+1921.0 -49.5 2.9 0
+1916.0 -40.2 3.7 0
+1911.0 -48.5 2.9 0
+1906.0 -39.7 3.7 0
+1901.0 -45.5 2.9 0
+1896.0 -44.5 2.9 0
+1891.0 -47.0 2.9 0
+1886.0 -52.9 2.9 0
+1881.0 -41.9 3.2 0
+1876.0 -53.3 2.9 0

@@ -1,0 +1,15 @@
+# REFERENCE: Ulm S.. Marine and estuarine reservoir effects in central Queensland, Australia: Determination of ΔR values. Geoarchaeology. 2002;17(4):319-348.
+# LABEL: Ulm_Bivalve_-23.85_151.266667_B
+# TYPE: Bivalve
+# SPECIES: Anadara trapezia
+# LOCATION: Port Curtis / Gladstone, Queensland, Australia
+# LATITUDE: -23.85
+# LONGITUDE: 151.266667
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Ulm (2002)
+# DOI: 10.1002/gea.10017
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1904.0 -58.2 5.7 0
+1904.0 -44.0 6.5 0

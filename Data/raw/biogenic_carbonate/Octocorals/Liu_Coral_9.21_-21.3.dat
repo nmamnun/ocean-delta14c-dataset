@@ -1,0 +1,24 @@
+# REFERENCE: Liu Q., Robinson L.F., Hendy E., Prokopenko M.G., Stewart J.A., Knowles T.D.J., Li T., Samperiz A.. Reinterpreting radiocarbon records in bamboo corals – New insights from the tropical North Atlantic. Geochimica et Cosmochimica Acta. 2023;348:296-308.
+# LABEL: Liu_Coral_9.21_-21.3
+# TYPE: Coral
+# SPECIES: Acanella
+# LOCATION: Central Atlantic seamounts (Liu et al. 2023)
+# LATITUDE: 9.21
+# LONGITUDE: -21.3
+# DEPTH_AS_STATED: -1409
+# DEPTH: -1409.0
+# SOURCE: Liu et al. (2023)
+# DOI: 10.1016/j.gca.2023.03.019
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2011.8 48.24 3.25 0
+2008.3 50.39 3.26 0
+2004.3 56.95 3.27 0
+1999.3 60.27 3.29 0
+1993.8 62.14 3.29 0
+1987.8 57.26 3.22 0
+1982.3 52.57 3.24 0
+1976.8 41.34 3.22 0
+1969.8 36.97 3.22 0
+1962.8 12.90 3.13 0
+1954.8 -27.57 3.01 0

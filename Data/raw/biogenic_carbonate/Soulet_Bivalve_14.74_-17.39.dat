@@ -1,0 +1,14 @@
+# REFERENCE: Soulet G., Maestrati P., Gofas S., Bayon G., Dewilde F., Labonne M., Dennielou B., Ferraton F., Siani G.. Marine reservoir ages for coastal West Africa. Geochronology. 2023;5(2):345-359.
+# LABEL: Soulet_Bivalve_14.74_-17.39
+# TYPE: Bivalve
+# SPECIES: Senilia senilis
+# LOCATION: Dakar, backwaters of the "Marigot de Hann", Senegal
+# LATITUDE: 14.74
+# LONGITUDE: -17.39
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Soulet et al. (2023)
+# DOI: 10.5194/gchron-5-345-2023
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1908.0 -72.026 -0.01 0

@@ -1,0 +1,15 @@
+# REFERENCE: Paterne M., Michel E., Héros V.. Variability of marine 14C reservoir ages in the Southern Ocean highlighting circulation changes between 1910 and 1950. Earth and Planetary Science Letters. 2019;511:99-104.
+# NOTE: Δ14C from Paterne et al. (2019) Table 1 sample AA-14785 (Ne); original value in Berkman & Forman (1996).
+# LABEL: Paterne_Gastropod_-68.783_-90.083
+# TYPE: Gastropod
+# SPECIES: Neobuccinum eatoni
+# LOCATION: Ross Sea, Antarctica
+# LATITUDE: -68.783
+# LONGITUDE: -90.083
+# DEPTH_AS_STATED: -120
+# DEPTH: -120.0
+# SOURCE: Berkman and Forman (1996); Paterne et al. (2019)
+# DOI: 10.1016/j.epsl.2019.01.029
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1917.0 -136.9 6.0 0

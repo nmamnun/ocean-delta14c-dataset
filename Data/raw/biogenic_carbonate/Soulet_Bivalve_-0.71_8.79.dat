@@ -1,0 +1,14 @@
+# REFERENCE: Soulet G., Maestrati P., Gofas S., Bayon G., Dewilde F., Labonne M., Dennielou B., Ferraton F., Siani G.. Marine reservoir ages for coastal West Africa. Geochronology. 2023;5(2):345-359.
+# LABEL: Soulet_Bivalve_-0.71_8.79
+# TYPE: Bivalve
+# SPECIES: Ostrea stentina
+# LOCATION: Port-Gentil, Gabon
+# LATITUDE: -0.71
+# LONGITUDE: 8.79
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Soulet et al. (2023)
+# DOI: 10.5194/gchron-5-345-2023
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1948.0 -60.176 -0.001 0

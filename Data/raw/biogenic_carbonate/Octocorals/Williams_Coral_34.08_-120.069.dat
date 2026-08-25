@@ -1,0 +1,17 @@
+# REFERENCE: Williams B., Barnes S., Knaak M., Druffel E.R.M., McCarthy M., Pugsley G., Vokhshoori N., Fiechter J., Etnoyer P., Caldow C.. Proteinaceous corals reveal heterogeneity in shifting Southern California oceanographic regimes. Marine Environmental Research. 2025;204:106954.
+# LABEL: Williams_Coral_34.08_-120.069
+# TYPE: Coral
+# SPECIES: Eugorgia rubens
+# LOCATION: Carrington Point, Santa Barbara
+# LATITUDE: 34.08
+# LONGITUDE: -120.069
+# DEPTH_AS_STATED: -65
+# DEPTH: -65.0
+# SOURCE: Williams et al. (2025)
+# DOI: 10.1016/j.marenvres.2025.106954
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2010.0 13.879 -999.9 0
+1983.0 21.758 -999.9 0
+1977.0 34.204 -999.9 0
+1967.5 67.385 -999.9 0

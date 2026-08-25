@@ -1,0 +1,16 @@
+# REFERENCE: Kilada R.W., Campana S.E., Roddick D.. Growth and sexual maturity of the northern propellerclam (Cyrtodaria siliqua) in Eastern Canada, with bomb radiocarbon age validation. Marine Biology. 2009;156(5):1029-1037.
+# LABEL: Kilada_Bivalve_44.5_-58_C
+# TYPE: Bivalve
+# SPECIES: Cyrtodaria siliqua
+# LOCATION: Banquereau Bank, Scotian Shelf, NW Atlantic
+# LATITUDE: 44.5
+# LONGITUDE: -58.0
+# DEPTH_AS_STATED: 50-110
+# DEPTH: -80.0
+# SOURCE: Kilada et al. (2009)
+# DOI: 10.1007/s00227-009-1146-9
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1975.0 54.3 -999.9 0
+1961.5 -32.4 -999.9 0
+1950.0 -56.1 -999.9 0

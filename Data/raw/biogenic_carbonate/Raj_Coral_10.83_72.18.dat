@@ -1,0 +1,41 @@
+# REFERENCE: Raj H., Dabhi A.J., Banerji U.S., Bhushan R.. Pre-bomb marine reservoir corrections for the southeastern Arabian Sea. Radiocarbon. 2026;68(2):392-405.
+# NOTE: Tabulated AMS pMC values from Table T1 (Raj et al. 2026); not digitized from a figure.
+# NOTE: Calendar years from X-ray annual-band chronology (Fig. S1): core top = 2015 (collection year).
+# NOTE: Depth-year model linear between top (0 mm = 2015.0) and oldest Table 1 pre-bomb pool (800 mm = 1949.5 AD; 1948-1951).
+# NOTE: DELC14 = 10 * (pMC - 100); DELC14UNC = 10 * sigma_pMC (per mil).
+# NOTE: Keep in raw/ for provenance only until chronology is independently verified against Fig. S1 band count.
+# LABEL: Raj_Coral_10.83_72.18
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Agatti Island, Lakshadweep
+# LATITUDE: 10.83
+# LONGITUDE: 72.18
+# DEPTH: -4.0
+# SOURCE: Raj et al. (2026)
+# DOI: 10.1017/RDC.2025.10173
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2015.0 46.8 6.1 0
+2011.7 65.7 6.2 0
+2008.4 60.0 6.5 0
+2005.2 42.6 5.7 0
+2001.9 64.0 6.0 0
+1998.6 64.5 6.0 0
+1995.4 71.3 6.4 0
+1992.1 87.4 7.6 0
+1988.8 85.9 6.8 0
+1985.5 123.2 5.9 0
+1982.2 68.8 7.1 0
+1979.0 63.5 6.9 0
+1975.7 100.5 7.0 0
+1972.4 87.7 8.4 0
+1969.2 85.8 7.1 0
+1965.9 54.5 6.9 0
+1962.6 -21.3 8.6 0
+1959.3 -58.0 6.4 0
+1957.7 -46.3 5.2 0
+1956.0 -70.1 7.8 0
+1954.4 -52.2 6.9 0
+1952.8 -88.4 6.5 0
+1951.1 -45.9 5.1 0
+1949.5 -60.8 7.7 0

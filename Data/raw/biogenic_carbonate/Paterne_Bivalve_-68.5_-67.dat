@@ -1,0 +1,15 @@
+# REFERENCE: Paterne M., Michel E., Héros V.. Variability of marine 14C reservoir ages in the Southern Ocean highlighting circulation changes between 1910 and 1950. Earth and Planetary Science Letters. 2019;511:99-104.
+# NOTE: Δ14C from Paterne et al. (2019) Table 1 sample GX18581 (Ac); original value in Berkman & Forman (1996).
+# LABEL: Paterne_Bivalve_-68.5_-67
+# TYPE: Bivalve
+# SPECIES: Adamussum colbecki
+# LOCATION: Antarctic Peninsula, Southern Ocean
+# LATITUDE: -68.5
+# LONGITUDE: -67.0
+# DEPTH_AS_STATED: -20 - 30
+# DEPTH: -25.0
+# SOURCE: Berkman and Forman (1996); Paterne et al. (2019)
+# DOI: 10.1016/j.epsl.2019.01.029
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1940.0 -166.8 3.9 0

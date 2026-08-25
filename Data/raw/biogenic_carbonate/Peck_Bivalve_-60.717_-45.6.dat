@@ -1,0 +1,17 @@
+# REFERENCE: Peck L.S., Brey T.. Bomb signals in old Antarctic brachiopods. Nature. 1996;380(6571):207-208.
+# NOTE: Δ14C from Paterne et al. (2019) Table 1 (Signy Is.); original values in Reimer & Reimer (2001) marine reservoir database.
+# LABEL: Peck_Bivalve_-60.717_-45.6
+# TYPE: Bivalve
+# SPECIES: Liothyrella uva
+# LOCATION: Signy Island, South Orkney Islands, Antarctica
+# LATITUDE: -60.717
+# LONGITUDE: -45.6
+# DEPTH_AS_STATED: Antarctic surface water
+# DEPTH: -999.9
+# SOURCE: Peck and Brey (1996); Paterne et al. (2019)
+# DOI: 10.1038/380207a0
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1953.0 -149.7 5.1 0
+1950.0 -135.5 4.7 0
+1949.0 -153.5 4.6 0

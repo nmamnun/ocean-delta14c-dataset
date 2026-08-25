@@ -1,0 +1,33 @@
+# REFERENCE: Weidman CR. Development and Application of the Mollusc Arctica islandica as a Paleoceanographic Tool for the North Atlantic Ocean. PhD Thesis, Massachusetts Institute of Technology and Woods Hole Oceanographic Institution. 1995.
+# LABEL: Weidman_Bivalve_54.4_6.5
+# TYPE: Bivalve
+# SPECIES: Arctica Islandica
+# LOCATION: Georges Bank / temperate North Atlantic
+# LATITUDE: 54.4
+# LONGITUDE: 6.5
+# DEPTH_AS_STATED: -37
+# DEPTH: -37.0
+# SOURCE: Weidman (1995)
+# DOI: NO DOI
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1989.5 126.4 7.0 0
+1984.5 137.2 6.1 0
+1981.0 133.7 13.6 0
+1980.5 173.0 5.4 0
+1976.0 186.7 3.7 0
+1974.5 216.0 10.5 0
+1974.0 220.4 6.2 0
+1971.5 216.7 3.8 0
+1970.0 210.7 -999.9 0
+1970.0 228.4 5.0 0
+1969.0 222.8 7.6 0
+1967.5 239.3 13.3 0
+1966.0 234.2 8.5 0
+1963.5 116.6 9.1 0
+1962.0 26.2 4.3 0
+1960.0 9.5 7.8 0
+1959.0 -24.2 3.9 0
+1954.0 -83.3 12.3 0
+1950.0 -64.1 12.2 0
+1948.0 -50.0 3.9 0

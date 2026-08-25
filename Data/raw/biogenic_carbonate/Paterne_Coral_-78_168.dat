@@ -1,0 +1,17 @@
+# REFERENCE: Paterne M., Michel E., Héros V.. Variability of marine 14C reservoir ages in the Southern Ocean highlighting circulation changes between 1910 and 1950. Earth and Planetary Science Letters. 2019;511:99-104.
+# LABEL: Paterne_Coral_-78_168
+# TYPE: Coral
+# SPECIES: Gardineria antarctica
+# LOCATION: Ross Sea, Antarctica
+# LATITUDE: -78.0
+# LONGITUDE: 168.0
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Paterne et al. (2019); Hall et al. (2010)
+# DOI: 10.1016/j.epsl.2019.01.029
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1909.0 -151.1 18.2 0
+1901.0 -124.9 3.9 0
+1862.0 -138.2 5.1 0
+1847.0 -150.0 5.6 0

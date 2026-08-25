@@ -1,0 +1,26 @@
+# REFERENCE: Weidman C.R., Jones G.A.. A shell‐derived time history of bomb <sup>14</sup>C on Georges Bank and its Labrador Sea implications. Journal of Geophysical Research: Oceans. 1993;98(C8):14577-14588.
+# LABEL: Weidman&Jones_Bivalve_41_-67
+# TYPE: Bivalve
+# SPECIES: Arctica Islandica
+# LOCATION: Georges Bank / temperate North Atlantic
+# LATITUDE: 41.0
+# LONGITUDE: -67.0
+# DEPTH_AS_STATED: -76
+# DEPTH: -76.0
+# SOURCE: Weidman and Jones (1993)
+# DOI: 10.1029/93JC00785
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1988.5 42.8 7.4 0
+1984.0 51.1 7.7 0
+1979.0 47.7 7.5 0
+1974.0 77.0 7.6 0
+1969.0 74.8 7.4 0
+1964.0 32.3 6.7 0
+1959.5 -34.4 6.4 0
+1954.5 -66.0 6.2 0
+1951.5 -74.6 6.2 0
+1948.5 -65.3 6.3 0
+1945.5 -70.6 6.2 0
+1942.0 -64.4 6.1 0
+1939.0 -61.3 6.2 0

@@ -1,0 +1,22 @@
+# REFERENCE: Burr G.S., Beck J.W., Corrège T., Cabioch G., Taylor F.W., Donahue D.J.. Modern and Pleistocene Reservoir Ages Inferred from South Pacific Corals. Radiocarbon. 2009;51(1):319-335.
+# LABEL: Burr_Coral_-27_-109
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Easter Island (Rapa Nui), Chile
+# LATITUDE: -27.0
+# LONGITUDE: -109.0
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Burr et al. (2009)
+# DOI: 10.1017/S0033822200033853
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1955.8 -50.8 4.5 0
+1955.7 -43.5 5.7 0
+1955.4 -51.4 4.5 0
+1955.0 -57.5 4.6 0
+1954.2 -45.7 4.6 0
+1953.6 -48.5 4.5 0
+1953.1 -50.3 4.5 0
+1952.6 -48.7 4.9 0
+1952.2 -48.3 4.9 0

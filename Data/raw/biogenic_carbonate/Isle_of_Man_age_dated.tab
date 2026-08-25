@@ -1,0 +1,58 @@
+/* DATA DESCRIPTION:
+Citation:	Butler, Paul G; Scourse, James D; Richardson, Christopher A; Wanamaker, Alan D; Bryant, Charlotte L; Bennell, James (2009): Radiocarbon analyses of absolutely dated Arctica islandica shell material from the Irish Sea [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.816177, 
+	In supplement to: Butler, PG et al. (2009): Continuous marine radiocarbon reservoir calibration and the 13C Suess effect in the Irish Sea: Results from the first multi-centennial shell-based marine master chronology. Earth and Planetary Science Letters, 279(3-4), 230-241, https://doi.org/10.1016/j.epsl.2008.12.043
+Coverage:	LATITUDE: 54.200000 * LONGITUDE: -5.500000
+Event(s):	Isle_of_Man * LATITUDE: 54.200000 * LONGITUDE: -5.500000 * LOCATION: Irish Sea * METHOD/DEVICE: Dredge (DRG) * COMMENT: Position estimated
+Comment:	AGE [ka BP] based on Sclero year of birth . MARINE04: 1950 = 469 a ± 24
+Parameter(s):	Sample ID (Sample ID) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk)
+	AGE [ka BP] (Age) * GEOCODE
+	Age [a AD/CE] (Age) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: Sclero year of birth
+	Age [a AD/CE] (Age) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: Sclero year of death
+	Longevity [a] (Longevity) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: based on sclero year of death minus sclero year of birth
+	Age, dated [ka] (Age dated) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: Uncalibrated Radiocarbon Age
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: 1 sigma
+	Age, relative [ka] (Age rel) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: 1950 - Sclero Year of Death + 20
+	Age, dated [ka] (Age dated) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: INTCAL04
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: INTCAL04
+	Age, dated [ka] (Age dated) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: MARINE04 equivalent of 1950-Sclero Year of Death+20
+	Age, dated, standard deviation [±] (Age dated std dev) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: MARINE04 equivalent of 1950-Sclero Year of Death+20
+	Δ R (Δ R) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: Uncalibrated Radiocarbon Age - MARINE04 [ka]
+	Δ R error [±] (Δ R e) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: Uncalibrated Radiocarbon Age Error and MARINE04 Error taken in quadrature [ka]
+	Age [a AD/CE] (Age) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: year of death - 20
+	Age, dated [ka] (Age dated) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: Global Average Reservoir Age
+	Age, dated [ka] (Age dated) * PI: Butler, Paul G (https://orcid.org/0000-0002-9924-0316, p.g.butler@bangor.ac.uk) * COMMENT: Global Average Reservoir Age + Delta R
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	496 data points
+*/
+Sample ID	Age [ka BP]	Age [a AD/CE] (Sclero year of birth)	Age [a AD/CE] (Sclero year of death)	Longevity [a] (based on sclero year of death...)	Age dated [ka] (Uncalibrated Radiocarbon Age)	Age dated std dev [±] (1 sigma)	Age rel [ka] (1950 - Sclero Year of Death + 20)	Age dated [ka] (INTCAL04)	Age dated std dev [±] (INTCAL04)	Age dated [ka] (MARINE04 equivalent of 1950-S...)	Age dated std dev [±] (MARINE04 equivalent of 1950-S...)	Δ R (Uncalibrated Radiocarbon Age ...)	Δ R e [±] (Uncalibrated Radiocarbon Age ...)	Age [a AD/CE] (year of death - 20)	Age dated [ka] (Global Average Reservoir Age)	Age dated [ka] (Global Average Reservoir Age ...)
+0525388	0.426	1524	1593	70	0.732	0.035	0.377	0.331	0.008	0.723	0.023	0.009	0.04188078	1573	0.392	0.401
+0545374	0.435	1515	1665	151	0.581	0.035	0.305	0.273	0.008	0.686	0.023	-0.105	0.04188078	1645	0.413	0.308
+0525363	0.398	1552	1670	119	0.642	0.035	0.300	0.251	0.007	0.677	0.023	-0.035	0.04188078	1650	0.426	0.391
+0525391	0.338	1612	1676	65	0.510	0.037	0.294	0.238	0.008	0.665	0.023	-0.155	0.04356604	1656	0.427	0.272
+0545308	0.329	1621	1699	79	0.588	0.035	0.271	0.170	0.008	0.621	0.023	-0.033	0.04188078	1679	0.451	0.418
+0545404	0.418	1532	1711	180	0.534	0.035	0.259	0.130	0.006	0.596	0.023	-0.062	0.04188078	1691	0.466	0.404
+0545369	0.382	1568	1729	155	0.554	0.035	0.241	0.098	0.006	0.560	0.023	-0.006	0.04188078	1709	0.462	0.456
+0525398	0.264	1686	1805	120	0.475	0.037	0.165	0.216	0.008	0.536	0.023	-0.061	0.04356604	1785	0.320	0.259
+0545316	0.246	1704	1806	103	0.503	0.035	0.164	0.216	0.008	0.537	0.023	-0.034	0.04188078	1786	0.321	0.287
+0525441	0.286	1664	1808	145	0.489	0.035	0.162	0.218	0.008	0.539	0.023	-0.050	0.04188078	1788	0.321	0.271
+0525372	0.272	1678	1814	137	0.519	0.037	0.156	0.214	0.008	0.543	0.023	-0.024	0.04356604	1794	0.329	0.305
+0525397	0.317	1633	1827	195	0.448	0.035	0.143	0.145	0.008	0.531	0.023	-0.083	0.04188078	1807	0.386	0.303
+0535416	0.271	1679	1827	148	0.425	0.035	0.143	0.145	0.008	0.531	0.023	-0.106	0.04188078	1807	0.386	0.280
+0525389	0.248	1702	1834	133	0.466	0.037	0.136	0.114	0.008	0.520	0.023	-0.054	0.04356604	1814	0.406	0.352
+0545341	0.240	1710	1854	144	0.428	0.037	0.116	0.109	0.008	0.492	0.023	-0.064	0.04356604	1834	0.383	0.319
+0625404	0.330	1620	1858	239	0.474	0.035	0.112	0.118	0.008	0.490	0.023	-0.016	0.04188078	1838	0.372	0.356
+0525395	0.242	1708	1858	151	0.379	0.035	0.112	0.118	0.008	0.490	0.023	-0.111	0.04188078	1838	0.372	0.261
+0525491	0.223	1727	1860	133	0.475	0.035	0.110	0.122	0.008	0.490	0.023	-0.015	0.04188078	1840	0.368	0.353
+0625331	0.251	1699	1866	168	0.423	0.035	0.104	0.114	0.008	0.487	0.023	-0.064	0.04188078	1846	0.373	0.309
+0525394	0.314	1636	1873	238	0.466	0.035	0.097	0.119	0.008	0.484	0.023	-0.018	0.04188078	1853	0.365	0.347
+0525453	0.130	1820	1882	62	0.381	0.035	0.088	0.120	0.006	0.482	0.023	-0.101	0.04188078	1862	0.362	0.261
+0525314	0.244	1706	1895	190	0.380	0.035	0.075	0.120	0.007	0.475	0.023	-0.095	0.04188078	1875	0.355	0.260
+0535312	0.183	1767	1902	135	0.359	0.035	0.068	0.103	0.008	0.471	0.023	-0.112	0.04188078	1882	0.368	0.256
+0525442	0.236	1714	1908	195	0.396	0.035	0.062	0.100	0.007	0.466	0.023	-0.070	0.04188078	1888	0.366	0.296
+0425302	0.190	1760	1909	149	0.388	0.035	0.061	0.099	0.007	0.466	0.023	-0.078	0.04188078	1889	0.367	0.289
+0425368	0.234	1716	1913	198	0.424	0.037	0.057	0.086	0.007	0.462	0.023	-0.038	0.04356604	1893	0.376	0.338
+0545370	0.131	1819	1917	98	0.427	0.035	0.053	0.075	0.007	0.458	0.023	-0.031	0.04188078	1897	0.383	0.352
+0425331	0.235	1715	1919	205	0.323	0.035	0.051	0.072	0.007	0.455	0.023	-0.132	0.04188078	1899	0.383	0.251
+0545410	0.224	1726	1926	200	0.397	0.035	0.044	0.087	0.007	0.449	0.023	-0.052	0.04188078	1906	0.362	0.310
+0535483	0.095	1855	1926	72	0.423	0.035	0.044	0.087	0.007	0.449	0.023	-0.026	0.04188078	1906	0.362	0.336
+0525399	0.221	1729	1933	205	0.361	0.035	0.037	0.102	0.007	0.448	0.023	-0.087	0.04188078	1913	0.346	0.259

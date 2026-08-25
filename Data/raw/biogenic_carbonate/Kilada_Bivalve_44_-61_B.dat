@@ -1,0 +1,16 @@
+# REFERENCE: Kilada R.W., Campana S.E., Roddick D.. Validated age, growth, and mortality estimates of the ocean quahog (Arctica islandica) in the western Atlantic. ICES Journal of Marine Science. 2007;64(1):31-38.
+# LABEL: Kilada_Bivalve_44_-61_B
+# TYPE: Bivalve
+# SPECIES: Arctica islandica
+# LOCATION: Sable Bank, Scotian Shelf, NW Atlantic
+# LATITUDE: 44.0
+# LONGITUDE: -61.0
+# DEPTH_AS_STATED: -33
+# DEPTH: 33.0
+# SOURCE: Kilada et al. (2007)
+# DOI: 10.1093/icesjms/fsl001
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1976.0 66.3 -999.9 0
+1964.5 77.5 -999.9 0
+1960.5 -9.3 -999.9 0

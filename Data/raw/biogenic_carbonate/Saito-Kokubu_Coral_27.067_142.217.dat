@@ -1,0 +1,20 @@
+# REFERENCE: Saito-Kokubu Y., Mitsuguchi T., Watanabe T., Yamada T., Asami R., Iryu Y.. Preliminary Test of the EA-AGE3 System for <sup>14</sup>C Measurement of CaCO<sub>3</sub> Samples and Coral-Based Estimation of Marine Reservoir Correction in the Ogasawara Islands, Northwestern Subtropical Pacific. Radiocarbon. 2019;61(5):1593-1601.
+# LABEL: Saito-Kokubu_Coral_27.067_142.217
+# TYPE: Coral
+# SPECIES: Porites lutea
+# LOCATION: Chichijima, Ogasawara Islands, Japan
+# LATITUDE: 27.067
+# LONGITUDE: 142.217
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Saito-Kokubu et al. (2019)
+# DOI: 10.1017/RDC.2019.69
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1949.0 -45.9 3.6 0
+1946.0 -52.5 3.6 0
+1943.0 -48.3 3.7 0
+1940.0 -42.3 3.6 0
+1937.0 -41.0 3.7 0
+1934.0 -42.8 3.6 0
+1931.0 -42.1 3.6 0

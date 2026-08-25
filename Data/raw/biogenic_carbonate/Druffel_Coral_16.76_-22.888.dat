@@ -1,0 +1,21 @@
+# REFERENCE: Druffel E.R.M.. Post-Bomb Radiocarbon Records of Surface Corals from the Tropical Atlantic Ocean. Radiocarbon. 1996;38(3):563-572.
+# LABEL: Druffel_Coral_16.76_-22.888
+# TYPE: Coral
+# SPECIES: Porites astreoides ssp. hentscheli
+# LOCATION: Cape Verde Islands, eastern Atlantic
+# LATITUDE: 16.76
+# LONGITUDE: -22.888
+# DEPTH_AS_STATED: -3 to -7
+# DEPTH: -5.0
+# SOURCE: Druffel (1996)
+# DOI: 10.1017/S0033822200030095
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1970.0 40.0 -999.9 0
+1969.0 53.0 -999.9 0
+1967.0 58.0 -999.9 0
+1966.0 43.0 -999.9 0
+1965.0 53.0 -999.9 0
+1964.0 40.0 -999.9 0
+1963.0 20.0 -999.9 0
+1962.0 15.0 -999.9 0

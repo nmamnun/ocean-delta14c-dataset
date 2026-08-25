@@ -1,0 +1,38 @@
+# REFERENCE: Sherwood O.A., Edinger E.N., Guilderson T.P., Ghaleb B., Risk M.J., Scott D.B.. Late Holocene radiocarbon variability in Northwest Atlantic slope waters. Earth and Planetary Science Letters. 2008;275(1-2):146-153.
+# LABEL: Sherwood_Coral_42_-65.5_B
+# TYPE: Coral
+# SPECIES: Primno resedaeformis
+# LOCATION: Northwest Atlantic margin
+# LATITUDE: 42.0
+# LONGITUDE: -65.5
+# DEPTH_AS_STATED: -275 to 450
+# DEPTH: -362.5
+# SOURCE: Sherwood et al. (2008)
+# DOI: 10.1016/j.epsl.2008.08.019
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2002.0 32.6 4.5 0
+1994.0 52.1 4.2 0
+1990.0 36.4 4.5 0
+1989.0 54.3 3.7 0
+1984.0 67.7 4.8 0
+1984.0 66.7 5.4 0
+1981.0 67.1 4.1 0
+1980.0 58.8 4.1 0
+1979.0 51.8 3.4 0
+1979.0 60.9 4.0 0
+1978.0 63.2 4.1 0
+1972.0 82.0 4.1 0
+1972.0 82.0 4.4 0
+1971.0 89.9 4.1 0
+1970.0 71.3 4.0 0
+1965.0 59.0 4.0 0
+1963.0 -32.4 4.25 0
+1960.0 -46.7 3.8 0
+1953.0 -77.3 3.4 0
+1951.0 -70.5 3.5 0
+1948.0 -80.3 3.3 0
+1947.0 -81.7 3.5 0
+1942.0 -71.6 3.3 0
+1934.0 -77.0 3.3 0
+1924.0 -72.3 3.4 0

@@ -1,0 +1,38 @@
+# REFERENCE: Roark EB, Guilderson TP, Dunbar RB, Ingram BL. Radiocarbon-based ages and growth rates of Hawaiian deep-sea corals. Marine Ecology Progress Series. 2006;327:1-14.
+# NOTE: Calcitic C. secundum — ambient DIC Δ14C archive (not proteinaceous gorgonian).
+# NOTE: Sample COR-RD97-01; 28 cm tall specimen; radial transect 0.5–0.6 mm milling (outermost cut 1 mm wide). Age ~68 yr (OSTI report).
+# NOTE: Δ14C from OSTI Table 3 / MEPS Suppl. Table A1 (CAMS LLNL); not recomputed here.
+# NOTE: DATE from Roark two-anchor chronology: 1997 at outer edge, 1973 at 4 mm (−100‰), 170 μm yr⁻¹ beyond.
+# LABEL: Roark_Coral_21.30_-157.66_A
+# TYPE: Coral
+# SPECIES: Corallium secundum
+# LOCATION: Makapuu deep-sea coral bed, southeast Oahu, Hawaii
+# LATITUDE: 21.3
+# LONGITUDE: -157.66
+# DEPTH: -450.0
+# SOURCE: Roark et al. (2006)
+# DOI: 10.3354/meps327001
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1925.2 -97.4 4.5 0
+1931.1 -96.4 3.2 0
+1934.0 -95.3 3.2 0
+1937.0 -112.3 3.4 0
+1939.9 -94.7 2.7 0
+1942.9 -105.8 2.6 0
+1945.9 -95.9 2.5 0
+1948.9 -100.0 3.3 0
+1951.9 -98.5 2.0 0
+1954.9 -97.2 2.5 0
+1957.8 -93.4 2.6 0
+1960.8 -96.8 2.5 0
+1963.8 -94.1 2.6 0
+1966.8 -96.8 2.6 0
+1969.8 -98.0 2.5 0
+1972.8 -97.1 2.5 0
+1975.8 -95.0 2.5 0
+1978.8 -88.3 2.4 0
+1981.9 -72.1 2.6 0
+1984.9 -43.7 2.3 0
+1988.0 -4.1 3.1 0
+1991.0 3.5 2.2 0

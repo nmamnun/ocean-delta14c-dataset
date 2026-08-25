@@ -1,0 +1,15 @@
+# REFERENCE: Mitsuguchi T., Hirota M., Group P.L.A.D., Yamazaki A., Watanabe T., Yamano H.. Post-bomb coral Δ14C record from Iki Island, Japan: possible evidence of oceanographic conditions on the northern East China Sea shelf. Geo-Marine Letters. 2016;36(5):371-377.
+# LABEL: Mitsuguchi_Coral_26.12_127.75
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Okinawa Island, Japan
+# LATITUDE: 26.12
+# LONGITUDE: 127.75
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Mitsuguchi et al. (2016)
+# DOI: 10.1007/s00367-016-0456-4
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1996.5 106.3 2.8 0
+1992.5 119.5 2.8 0

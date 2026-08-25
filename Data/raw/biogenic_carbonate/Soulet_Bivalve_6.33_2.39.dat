@@ -1,0 +1,14 @@
+# REFERENCE: Soulet G., Maestrati P., Gofas S., Bayon G., Dewilde F., Labonne M., Dennielou B., Ferraton F., Siani G.. Marine reservoir ages for coastal West Africa. Geochronology. 2023;5(2):345-359.
+# LABEL: Soulet_Bivalve_6.33_2.39
+# TYPE: Bivalve
+# SPECIES: Bucardium ringens
+# LOCATION: Cotonou, Sea at a water depth of 20-25 meters
+# LATITUDE: 6.33
+# LONGITUDE: 2.39
+# DEPTH_AS_STATED: -20 to 25
+# DEPTH: -22.5
+# SOURCE: Soulet et al. (2023)
+# DOI: 10.5194/gchron-5-345-2023
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1910.0 -77.141 -0.01 0

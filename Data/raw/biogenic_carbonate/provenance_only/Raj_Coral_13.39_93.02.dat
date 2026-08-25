@@ -1,0 +1,24 @@
+# REFERENCE: Raj H., Bhushan R., Muruganantham M., Nambiar R., Dabhi A.J.. MARINE RESERVOIR AGE CORRECTION FOR THE ANDAMAN BASIN. Radiocarbon. 2020;62(5):1339-1347.
+# NOTE: This file contains only the pre-bomb Landfall Island subset (1948-1951) from
+# NOTE: Raj et al. (2020). It is not the full Andaman bomb-14C coral record.
+# NOTE: The complete 1948-2018 series is in Raj_and_Bhushan_2021_Coral_13.39_93.02.dat
+# NOTE: (raw and processed). Keep this copy in raw/ for provenance only.
+# NOTE: Do not copy to processed/biogenic_carbonate/ or include in delc14_biogenic_carbonate_combined.csv.
+# LABEL: Raj_Coral_13.39_93.02
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Landfall Island, northern Andaman Islands, India
+# LATITUDE: 13.39
+# LONGITUDE: 93.02
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Raj et al. (2020)
+# DOI: 10.1017/RDC.2020.91
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1948.0 -38.0 8.0 0
+1948.0 -32.0 8.0 0
+1949.0 -39.0 8.0 0
+1950.0 -54.0 8.0 0
+1951.0 -41.0 8.0 0
+1951.0 -38.0 8.0 0

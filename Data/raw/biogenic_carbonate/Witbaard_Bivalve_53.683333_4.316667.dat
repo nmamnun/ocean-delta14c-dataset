@@ -1,0 +1,18 @@
+# REFERENCE: Witbaard R., Jenness M.I., Van Der Borg K., Ganssen G.. Verification of annual growth increments in Arctica islandica L. from the North Sea by means of oxygen and carbon isotopes. Netherlands Journal of Sea Research. 1994;33(1):91-101.
+# LABEL: Witbaard_Bivalve_53.683333_4.316667
+# TYPE: Bivalve
+# SPECIES: Arctica Islandica
+# LOCATION: Oyster Ground, southern North Sea
+# LATITUDE: 53.683333
+# LONGITUDE: 4.316667
+# DEPTH_AS_STATED: -30-49
+# DEPTH: -39.5
+# SOURCE: Witbaard et al. (1994)
+# DOI: 10.1016/0077-7579(94)90054-X
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1986.0 114.0 22.0 0
+1981.5 142.0 13.0 0
+1976.5 166.0 17.0 0
+1971.5 139.0 20.0 0
+1966.5 206.0 6.0 0

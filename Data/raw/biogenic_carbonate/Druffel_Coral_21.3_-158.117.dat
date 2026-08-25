@@ -1,0 +1,23 @@
+# REFERENCE: Druffel E.R.M., Griffin S.. Large variations of surface ocean radiocarbon: Evidence of circulation changes in the southwestern Pacific. Journal of Geophysical Research: Oceans. 1993;98(C11):20249-20259.
+# LABEL: Druffel_Coral_21.3_-158.117
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Kahe Point, Oahu, Hawaii, USA
+# LATITUDE: 21.3
+# LONGITUDE: -158.117
+# DEPTH_AS_STATED: -10
+# DEPTH: -10.0
+# SOURCE: Druffel and Griffin (1993)
+# DOI: 10.1029/93JC02113
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1979.0 132.0 4.0 0
+1978.0 127.0 4.0 0
+1977.0 139.0 4.0 0
+1976.0 157.0 4.0 0
+1975.0 161.0 4.0 0
+1974.0 159.0 4.0 0
+1973.0 166.0 4.0 0
+1972.0 156.0 4.0 0
+1971.0 161.0 4.0 0
+1970.0 131.0 4.0 0

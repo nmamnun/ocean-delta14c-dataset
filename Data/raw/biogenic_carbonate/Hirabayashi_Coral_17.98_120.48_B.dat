@@ -1,0 +1,27 @@
+# REFERENCE: Hirabayashi S., Yokoyama Y., Suzuki A., Esat T., Miyairi Y., Aze T., Siringan F., Maeda Y.. Local marine reservoir age variability at Luzon Strait in the South China Sea during the Holocene. Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms. 2019;455:171-177.
+# NOTE: Table 1 reports conventional 14C age (yr BP), reservoir age R, and ΔR (14C yr); not Δ14C (‰).
+# NOTE: DATE = Analyzed Period (AD). DELC14/DELC14UNC from measured 14C age and 1σ (Table 1):
+# NOTE:   F14C = exp(−λ·T), λ = 1/8267 yr⁻¹; Δ14C = 1000 × [F14C × exp(λ·(1950 − Y)) − 1];
+# NOTE:   σ(Δ14C) = 1000 × λ × F14C × exp(λ·(1950 − Y)) × σ(T)  (Stuiver & Polach 1977).
+# LABEL: Hirabayashi_Coral_17.98_120.48_B
+# TYPE: Coral
+# SPECIES: Porites lutea
+# LOCATION: Currimao, Luzon, Philippines
+# LATITUDE: 17.98
+# LONGITUDE: 120.48
+# DEPTH_AS_STATED: -4.8
+# DEPTH: -5.0
+# SOURCE: Hirabayashi et al. (2019)
+# DOI: 10.1016/j.nimb.2018.12.001
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1949.5 -47.637 4.147 0
+1949.1 -55.278 3.085 0
+1948.4 -60.100 2.842 0
+1948.0 -46.657 2.998 0
+1947.4 -54.169 3.890 0
+1947.1 -56.877 2.966 0
+1946.5 -52.119 2.866 0
+1946.0 -56.066 3.197 0
+1945.4 -58.279 3.645 0
+1945.0 -51.373 2.869 0

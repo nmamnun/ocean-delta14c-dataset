@@ -1,0 +1,14 @@
+# REFERENCE: Paterne M., Michel E., Héros V.. Variability of marine 14C reservoir ages in the Southern Ocean highlighting circulation changes between 1910 and 1950. Earth and Planetary Science Letters. 2019;511:99-104.
+# LABEL: Shen_Gastropod_-49.36_68.36_A
+# TYPE: Gastropod
+# SPECIES: Neobuccinum eatoni
+# LOCATION: Kerguelen Island, Southern Ocean
+# LATITUDE: -49.36
+# LONGITUDE: 68.36
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Paterne et al. (2019)
+# DOI: 10.1016/j.epsl.2019.01.029
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1914.0 -116.5 3.2 0

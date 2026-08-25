@@ -1,0 +1,28 @@
+# Conda environment for ocean-delta14c-dataset notebooks.
+# Tested with Python 3.14 on conda-forge (env: ocean_tracers).
+#
+#   conda env create -f environment.yml
+#   conda activate ocean-delta14c
+
+name: ocean-delta14c
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - xarray
+  - netcdf4
+  - cartopy
+  - gsw
+  - scipy
+  - scikit-learn
+  - requests
+  - openpyxl
+  - xlrd
+  - pymupdf
+  - jupyter
+  - notebook
+  - ipykernel
+  - tesseract  # Aramaki et al. (2019) OCR of scanned supplement pages

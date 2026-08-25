@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupytext companion scripts are not included in this repository
+Notebooks/*.py
+
+# Large local-only grids (download separately if needed)
+PYTHON_FUNCTIONS/assets/GEBCO_2024_sub_ice_topo.nc
+PYTHON_FUNCTIONS/assets/gebco.nc
+
+# Processed products and model inputs are not in this code deposit
+Data/processed/
+Data/OTHERS/
+Figures/
+
+# Large local-only downloads used to execute notebooks
+Data/raw/GLODAPv2.2023_Merged_Master_File.csv
+Data/raw/GLODAPv3_Merged_Master_File.csv
+Data/raw/cchdo/
+Data/raw/known_age_marine_carbonate/

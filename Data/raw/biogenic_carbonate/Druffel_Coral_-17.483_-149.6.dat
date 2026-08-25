@@ -1,0 +1,22 @@
+# REFERENCE: Druffel E.R.M., Griffin S.. Large variations of surface ocean radiocarbon: Evidence of circulation changes in the southwestern Pacific. Journal of Geophysical Research: Oceans. 1993;98(C11):20249-20259.
+# LABEL: Druffel_Coral_-17.483_-149.6
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Tahiti, French Polynesia
+# LATITUDE: -17.483
+# LONGITUDE: -149.6
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Druffel and Griffin (1993)
+# DOI: 10.1029/93JC02113
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1974.2 130.0 4.0 0
+1974.0 142.0 4.0 0
+1973.6 136.0 4.0 0
+1973.3 136.0 4.0 0
+1973.0 128.0 4.0 0
+1972.6 128.0 4.0 0
+1972.0 118.0 4.0 0
+1970.5 113.0 4.0 0
+1969.0 99.0 4.0 0

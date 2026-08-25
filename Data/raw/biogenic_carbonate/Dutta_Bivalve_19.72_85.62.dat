@@ -1,0 +1,14 @@
+# REFERENCE: Dutta K., Bhushan R., Somayajulu B.L.K.. ΔR Correction Values for the Northern Indian Ocean. Radiocarbon. 2001;43(2A):483-488.
+# LABEL: Dutta_Bivalve_19.72_85.62
+# TYPE: Bivalve
+# SPECIES: Marcia pinguis
+# LOCATION: Chilika Lake, Odisha, India
+# LATITUDE: 19.72
+# LONGITUDE: 85.62
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Dutta et al. (2001)
+# DOI: 10.1017/S0033822200038376
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1954.0 -50.0 6.0 0

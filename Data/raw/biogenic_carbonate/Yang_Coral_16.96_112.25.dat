@@ -1,0 +1,33 @@
+# REFERENCE: Yang L., Zhou W., Cheng P., Zhang L., Wei G., Ma X., Zhou J., Yan H., Chen N., Hou Y.. Monsoon-regulated marine carbon reservoir effect in the northern South China Sea. Radiocarbon. 2025;67(2):412-427.
+# LABEL: Yang_Coral_16.96_112.25
+# TYPE: Coral
+# SPECIES: Porites lutea
+# LOCATION: Xisha (Paracel) region, South China Sea
+# LATITUDE: 16.96
+# LONGITUDE: 112.25
+# DEPTH_AS_STATED: 4m
+# DEPTH: -4.0
+# SOURCE: Yang et al. (2025)
+# DOI: 10.1017/RDC.2024.118
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1949.0 -48.015 0.002 0
+1948.0 -55.129 0.002 0
+1947.0 -51.844 0.001 0
+1946.0 -46.761 0.001 0
+1945.0 -49.575 0.001 0
+1944.0 -50.29 0.001 0
+1943.0 -51.603 0.001 0
+1942.0 -46.423 0.001 0
+1941.0 -49.236 0.001 0
+1940.0 -50.05 0.001 0
+1939.0 -49.366 0.001 0
+1938.0 -50.679 0.0 0
+1937.0 -48.697 0.0 0
+1936.0 -52.007 0.0 0
+1935.0 -51.123 0.0 0
+1934.0 -51.837 0.0 0
+1933.0 -49.856 0.0 0
+1932.0 -49.372 0.0 0
+1931.0 -51.283 0.0 0
+1930.0 -50.4 0.0 0

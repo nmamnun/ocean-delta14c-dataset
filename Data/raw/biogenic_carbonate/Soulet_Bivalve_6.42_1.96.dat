@@ -1,0 +1,14 @@
+# REFERENCE: Soulet G., Maestrati P., Gofas S., Bayon G., Dewilde F., Labonne M., Dennielou B., Ferraton F., Siani G.. Marine reservoir ages for coastal West Africa. Geochronology. 2023;5(2):345-359.
+# LABEL: Soulet_Bivalve_6.42_1.96
+# TYPE: Bivalve
+# SPECIES: Senilia senilis
+# LOCATION: Ahémé Lake, Benin
+# LATITUDE: 6.42
+# LONGITUDE: 1.96
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Soulet et al. (2023)
+# DOI: 10.5194/gchron-5-345-2023
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1910.0 -54.782 -0.01 0

@@ -1,0 +1,36 @@
+# REFERENCE: Chakraborty S., Ramesh R., Krishnaswami S.. Air-sea exchange of CO2 in the Gulf of Kutch, northern Arabian Sea based on bomb-carbon in corals and tree rings. Proceedings of the Indian Academy of Sciences - Earth and Planetary Sciences. 1994;103(2):329-340.
+# NOTE: This file documents the Chakraborty et al. (1994) attribution for the Pirotan Island
+# NOTE: Favia speciosa bomb-14C series (Figure 2). The DATE/DELC14 values are identical to
+# NOTE: Bhushan_et_al_1994_Coral_22.6_70.dat: both derive from the same PRL radiocarbon
+# NOTE: measurements (Bhushan et al. 1994 date list CH-66–CH-88; samples GK-B1–GK-B16).
+# NOTE: Keep this copy in raw/ for provenance only. Do not copy to processed/biogenic_carbonate/
+# NOTE: or include in delc14_biogenic_carbonate_combined.csv — use Bhushan_et_al_1994_Coral_22.6_70.dat
+# NOTE: as the single processed archive to avoid duplicate rows at 22.6°N, 70°E.
+# LABEL: Chakraborty_Coral_22.6_70
+# TYPE: Coral
+# SPECIES: Favia speciosa
+# LOCATION: Pirotan Island, Gulf of Kutch, India
+# LATITUDE: 22.6
+# LONGITUDE: 70.0
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Chakraborty et al. (1994)
+# DOI: 10.1007/BF02839542
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1989.0 55.0 7.0 0
+1985.5 71.0 6.0 0
+1983.0 96.0 7.0 0
+1981.5 99.0 7.0 0
+1979.0 102.0 7.0 0
+1976.5 122.0 6.0 0
+1974.0 146.0 7.0 0
+1971.5 131.0 7.0 0
+1969.5 156.0 7.0 0
+1968.0 170.0 6.0 0
+1966.5 147.0 8.0 0
+1964.5 120.0 7.0 0
+1962.0 57.0 7.0 0
+1957.5 1.0 6.0 0
+1953.0 -53.0 6.0 0
+1950.0 -60.0 5.0 0

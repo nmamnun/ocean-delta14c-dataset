@@ -1,0 +1,14 @@
+# REFERENCE: Southon J., Kashgarian M., Fontugne M., Metivier B., W-S Yim W.. Marine Reservoir Corrections for the Indian Ocean and Southeast Asia. Radiocarbon. 2002;44(1):167-180.
+# LABEL: Southon_Bivalve_12.5_54_A
+# TYPE: Bivalve
+# SPECIES: Gafrarium callipygum
+# LOCATION: Socotra, Yemen
+# LATITUDE: 12.5
+# LONGITUDE: 54.0
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Southon et al. (2002)
+# DOI: 10.1017/S0033822200064778
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1850.0 -72.5 -999.9 0

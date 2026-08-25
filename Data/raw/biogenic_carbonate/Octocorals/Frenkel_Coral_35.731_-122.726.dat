@@ -1,0 +1,29 @@
+# REFERENCE: Frenkel M.M., LaVigne M., Miller H.R., Hill T.M., McNichol A., Gaylord M.L.. Quantifying bamboo coral growth rate nonlinearity with the radiocarbon bomb spike: A new model for paleoceanographic chronology development. Deep Sea Research Part I: Oceanographic Research Papers. 2017;125:26-39.
+# LABEL: Frenkel_Coral_35.731_-122.726
+# TYPE: Coral
+# SPECIES: Keratoisis
+# LOCATION: California Current, central California coast, USA
+# LATITUDE: 35.731
+# LONGITUDE: -122.726
+# DEPTH_AS_STATED: -1500
+# DEPTH: -1500.0
+# SOURCE: Frenkel et al. (2017)
+# DOI: 10.1016/j.dsr.2017.04.006
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2005.0 21.99 0.07 0
+1995.0 48.37 0.13 0
+1984.0 61.76 0.14 0
+1978.0 68.01 0.15 0
+1974.0 69.25 0.17 0
+1970.0 67.66 0.16 0
+1968.0 69.62 0.18 0
+1966.0 55.04 0.21 0
+1963.0 20.54 0.05 0
+1960.0 -61.13 0.25 0
+1957.0 -83.12 0.23 0
+1955.0 -97.2 0.22 0
+1953.0 -93.54 0.35 0
+1951.0 -94.16 0.29 0
+1949.0 -97.42 0.21 0
+1947.0 -89.06 0.24 0

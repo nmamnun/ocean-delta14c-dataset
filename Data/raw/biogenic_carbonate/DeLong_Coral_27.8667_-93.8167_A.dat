@@ -1,0 +1,49 @@
+# REFERENCE: DeLong K.L., Kilbourne K.H., Guilderson T.P., Wagner A.J., Slowey N., Palmer K., Hajdas I.. New and old coral radiocarbon records revisited for the subtropical and tropical Atlantic Ocean. Radiocarbon. 2025;67(3):487-512.
+# LABEL: DeLong_Coral_27.8667_-93.8167_A
+# TYPE: Coral
+# SPECIES: Siderastrea siderea
+# LOCATION: West Flower Garden Bank, Gulf of Mexico
+# LATITUDE: 27.8667
+# LONGITUDE: -93.8167
+# DEPTH_AS_STATED: -21.3
+# DEPTH: -21.3
+# SOURCE: DeLong et al. (2025)
+# DOI: 10.1017/RDC.2025.5
+# NOTE: Transcribed from NOAA/WDS Paleoclimatology study 39759 (https://www.ncei.noaa.gov/access/paleo-search/study/39759).
+# NOTE: Data file delong2024-05wfgb3.txt; dataset DOI 10.25921/53zm-gk19.
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2005.0 75.8 2.9 0
+2004.0 77.9 2.9 0
+2000.0 90.3 3.0 0
+2000.0 88.3 2.9 0
+1990.0 111.5 3.0 0
+1980.0 139.8 3.0 0
+1975.0 162.4 3.1 0
+1970.0 170.1 3.1 0
+1967.0 143.6 3.1 0
+1966.0 134.7 3.0 0
+1965.0 116.9 3.0 0
+1964.0 107.1 3.0 0
+1963.0 84.2 2.9 0
+1962.0 51.4 2.9 0
+1961.0 3.6 2.7 0
+1960.0 -10.3 2.7 0
+1959.0 -20.1 2.7 0
+1958.0 -36.0 2.6 0
+1957.0 -39.9 2.6 0
+1956.0 -43.8 2.6 0
+1955.0 -42.6 2.6 0
+1954.0 -50.5 2.6 0
+1953.0 -50.4 2.5 0
+1952.0 -53.3 2.6 0
+1951.0 -52.2 2.6 0
+1950.0 -49.1 2.6 0
+1945.0 -50.5 2.6 0
+1940.0 -48.9 2.6 0
+1936.0 -51.5 2.6 0
+1935.0 -49.3 2.6 0
+1934.0 -47.1 2.6 0
+1930.0 -46.8 2.6 0
+1929.0 -46.6 2.6 0
+1928.0 -44.5 2.6 0

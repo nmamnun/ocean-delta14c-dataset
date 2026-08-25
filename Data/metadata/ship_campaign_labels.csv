@@ -1,0 +1,87 @@
+match_type,match_key,label,origin
+expocode,49NZ20090410,P21 (2009),cchdo
+expocode,318M20100105,P06E (2010),cchdo
+expocode,33AT20120324,A22 (2012),cchdo
+expocode,33AT20120419,A20 (2012),cchdo
+expocode,33RO20130803,A16N (2013),cchdo
+expocode,096U20160426,P15S (2016),cchdo
+expocode,320620170703,P06W (2017),cchdo
+expocode,320620170820,P06E (2017),cchdo
+expocode,096U20180111,P11S (2018),cchdo
+expocode,320620180309,S04P (2018),cchdo
+expocode,33RO20180423,I07N (2018),cchdo
+expocode,325020190403,I06S (2019),cchdo
+expocode,33RR20220430,P02W (2022),cchdo
+expocode,33RR20220613,P02E (2022),cchdo
+expocode,33RO20230306,A16N leg 1 (2023),cchdo
+expocode,33RO20230413,A16N leg 2 (2023),cchdo
+expocode,325020240221,I08S (2024),cchdo
+expocode,35HT20180611A,A25 (2018),author
+expocode,740H20200119,A05 (2020),author
+expocode,740H20180228,A09.5 (2018),author
+source,Aramaki et al. (2001),Aramaki SW North Pacific Profiles (1997),literature
+source,Aramaki et al. (2019),North Pacific surface (2004--2016),literature
+source,Bauer et al. (1998),Bauer Eastern North Pacific Margin Transect (1995),literature
+source,Bhushan et al. (2000),Bhushan Arabian Sea Profiles (1994--1995),literature
+source,Broecker and Gerard (1969),Broecker–Gerard Mediterranean DIC Profiles (1956--1958),literature
+source,Broecker and Olson (1961),Multi-basin WOCE precursors (1955--1959),literature
+source,Burling and Garner (1959),NZOI Foundational South-West Pacific Section (1956--1958),literature
+source,Chanton (2018),Northern Gulf of Mexico (2011--2012),literature
+source,Delibrias (1980),Delibrias Southern Indian Ocean Profiles (1973--1975),literature
+source,Ding et al. (2018),Ding Kuroshio Extension Profiles (2015),literature
+source,Ding et al. (2020),Ding South China Sea Repeat Profiles (2015--2019),literature
+source,Druffel et al. (1989),Druffel Central North Pacific Section (1985),literature
+source,Druffel et al. (1992),Druffel Twin-Gyre Profiles (1987--1991),literature
+source,Druffel et al. (2008),Druffel Twin-Gyre Reoccupation (1999--2000),literature
+source,Druffel et al. (2010),Station M Surface Radiocarbon Time Series (1996--2004),literature
+source,Druffel et al. (2017),Arctic Amundsen and Beaufort (2009--2012),literature
+source,Dutta and Bhushan (2012); Dutta (2001),Dutta–Bhushan Northern Indian Ocean Compilation (1993--2012),literature
+source,Dutta et al. (2010),Dutta Bay of Bengal Surface Survey (2006),literature
+source,Fairhall and Young 1985,Historical observations prior to GEOSECS (1955--1975),literature
+source,Gamo et al. (1987),NW Pacific CYGNUS 11 (1980),literature
+source,Gao et al. (2019),Gao South China Sea Surface Survey (2014),literature
+source,Gao et al. (2021),Eastern tropical Indian Ocean (2014),literature
+source,Garcia-Tigreros and Kessler (2018),Hudson Canyon margin (2014),literature
+source,Garcia-Tigreros et al. (2021),Mid-Atlantic Bight (2017),literature
+source,Ge et al. (2016),Ge East China Sea Shelf–Slope Profiles (2014),literature
+source,Ge et al. (2022),Ge Western North Pacific P1 Section (2019),literature
+source,Girguis and Shah Walter (2024),North Pond MAR (2012--2017),literature
+source,Griffith et al. (2012),Joint Ocean Ice Study (JOIS) (2008),literature
+source,Grotheer et al. (2025),Grotheer Antarctic Peninsula Profiles (2022),literature
+source,Guilderson et al. (2006),Guilderson Gulf of Alaska Profiles (2002),literature
+source,Guilderson et al. 2012,Drake Passage Radiocarbon (Δ14C) of DIC (2006--2010),literature
+source,Hauksson et al. (2024),Newport Beach time series (2011--2022),literature
+source,Hill et al. (2011),Hill California margin seamount profiles (2004),literature
+source,Hinger et al. (2010),Newport Beach time series (2004--2008),literature
+source,Jasperse et al. (2025),Jasperse Canadian Arctic Section Profiles (2019--2021),literature
+source,Jones et al. (1994),Polar Star Canada Basin Profiles (1992),literature
+source,Kaizer et al. (2020),Kaizer Western North Pacific Meridional Section (2012),literature
+source,Komada et al. (2016),Santa Barbara and Santa Monica (2012--2013),literature
+source,Kumamoto et al. (2002),Kumamoto NW North Pacific Profiles (1997--1998),literature
+source,Lan et al. (2023),Lan Tokara Strait Profiles (2022),literature
+source,Lan et al. (2024),Lan Kuroshio Repeat Profiles (2022),literature
+source,Leboucher et al. (2004),Leboucher Australia–Bali Indian Ocean Section (1989),literature
+source,Linick 1978,Historical observations prior to GEOSECS (1955--1975),literature
+source,Linick 1978; Bien et al. 1960,Historical observations prior to GEOSECS (1955--1975),literature
+source,Linick 1978; Bien et al. 1965,Historical observations prior to GEOSECS (1955--1975),literature
+source,Macdonald & Carmack (1991),Macdonald–Carmack Canada Basin Deep Profiles (1989),literature
+source,Masiello et al. (1998),Station M Deep-Water Profile Time Series (1991--1996),literature
+source,Niu et al. (2022),Niu South China Sea Profile Snapshot (2015),literature
+source,Nydal et al. 1998,Global surface cargo-ship series (1965--1994),literature
+source,Povinec et al. (2004),Povinec SW North Pacific Profiles (1997),literature
+source,Rafter and O'Brien (1970),Rafter–O'Brien South Pacific Surface Series I (1968--1969),literature
+source,Rafter and O'Brien (1972),Rafter–O'Brien South Pacific Surface Series II (1969--1971),literature
+source,Santos et al. (2011),Newport Beach time series (2008--2010),literature
+source,Schlosser et al. (1994),ARCTIC‐91 (ARK‐VIII/3) (1987--1991),literature
+source,Schlosser et al. (1997),Arctic Ocean Section (AOS) 1994 Canada Basin (1994),literature
+source,Servettaz et al. (2019),Western Coral Sea (2017),literature
+source,Severinghaus et al. (1996),Gulf of Mexico and Mediterranean outflow (1992--1993),literature
+source,Sparks et al. (1992),Sparks South Pacific STCZ Profiles (1987--1989),literature
+source,Tsuboi et al. (2011),Tsuboi Kuroshio Profile Survey (2005--2006),literature
+source,Tsunogai et al. (1995),Tsunogai NPIW Repeat Sections (1983--1991),literature
+source,Vogel (1970),Vogel Southampton–Cape Town Surface Transect (1967),literature
+source,Vogel and Marais (1971),Vogel–Marais Southern Hemisphere Surface Series (1961--1970),literature
+source,Williams et al. (1992),Williams Santa Monica Basin Profiles (1987),literature
+source,Zeidan et al. (2022),Baffin Bay (2019),literature
+source,Östlund and Engstrand (1963),Ostlund–Engstrand Bay of Biscay–Norwegian Sea Profiles (1958--1959),literature
+source,Östlund et al. (1987),Arctic Ocean ice camps (1979--1985),literature

@@ -1,0 +1,24 @@
+# REFERENCE: Jones K.B., Hodgins G.W.L., Etayo-Cadavid M.F., Andrus C.F.T.. Upwelling signals in radiocarbon from early 20th-century Peruvian bay scallop (<i>Argopecten purpuratus</i>) shells. Quaternary Research. 2009;72(3):452-456.
+# LABEL: Jones_Bivalve_-8_-78.58
+# TYPE: Bivalve
+# SPECIES: Argopecten purpuratus
+# LOCATION: Peru margin, southeast Pacific
+# LATITUDE: -8.0
+# LONGITUDE: -78.58
+# DEPTH_AS_STATED: -20
+# DEPTH: -20.0
+# SOURCE: Jones et al. (2009)
+# DOI: 10.1016/j.yqres.2009.07.008
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1926.0 -80.0 5.0 0
+1926.0 -77.0 5.0 0
+1926.0 -81.0 5.0 0
+1926.0 -78.0 4.0 0
+1926.0 -83.0 4.0 0
+1926.0 -75.0 5.0 0
+1926.0 -77.0 4.0 0
+1926.0 -75.0 4.0 0
+1926.0 -65.0 6.0 0
+1926.0 -69.0 5.0 0
+1926.0 -72.0 5.0 0

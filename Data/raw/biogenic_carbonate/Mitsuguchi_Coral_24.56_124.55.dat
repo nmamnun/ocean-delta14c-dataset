@@ -1,0 +1,47 @@
+# REFERENCE: Mitsuguchi T., Kitagawa H., Matsumoto E., Shibata Y., Yoneda M., Kobayashi T., Uchida T., Ahagon N.. High-resolution 14C analyses of annually-banded coral skeletons from Ishigaki Island, Japan: implications for oceanography. Nuclear Instruments and Methods in Physics Research Section B. 2004;223-224:455-459.
+# LABEL: Mitsuguchi_Coral_24.56_124.55
+# TYPE: Coral
+# SPECIES: Porites lutea
+# LOCATION: Ishigaki Island, Ryukyu Islands, Japan
+# LATITUDE: 24.56
+# LONGITUDE: 124.55
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Mitsuguchi et al. (2004)
+# DOI: 10.1016/j.nimb.2004.04.086
+# NOTES: Δ14C digitized from Fig. 3(B); ~quarterly samples 1985–1993; error bars in paper are 70% CI; DELC14UNC = estimated half 70% CI.
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1993.00 79.0 4.0 0
+1992.75 102.0 4.5 0
+1992.50 118.0 4.5 0
+1992.25 115.0 4.0 0
+1992.00 121.0 4.5 0
+1991.75 118.0 4.5 0
+1991.50 115.0 4.0 0
+1991.25 101.0 4.0 0
+1991.00 107.0 4.0 0
+1990.75 107.0 4.0 0
+1990.50 110.0 4.0 0
+1990.25 98.0 4.5 0
+1990.00 109.0 4.0 0
+1989.75 125.0 4.5 0
+1989.50 137.0 5.0 0
+1989.25 122.0 4.5 0
+1989.00 123.0 4.0 0
+1988.75 125.0 4.5 0
+1988.50 129.0 4.5 0
+1988.25 124.0 4.0 0
+1988.00 111.0 4.0 0
+1987.75 111.0 4.0 0
+1987.50 124.0 4.5 0
+1987.25 128.0 4.5 0
+1987.00 123.0 4.0 0
+1986.75 139.0 5.0 0
+1986.50 137.0 4.5 0
+1986.25 130.0 4.5 0
+1986.00 141.0 5.0 0
+1985.75 145.0 5.0 0
+1985.50 140.0 4.5 0
+1985.25 132.0 4.5 0
+1985.00 124.0 4.0 0

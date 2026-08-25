@@ -1,0 +1,25 @@
+# REFERENCE: Liu Q., Robinson L.F., Hendy E., Prokopenko M.G., Stewart J.A., Knowles T.D.J., Li T., Samperiz A.. Reinterpreting radiocarbon records in bamboo corals – New insights from the tropical North Atlantic. Geochimica et Cosmochimica Acta. 2023;348:296-308.
+# LABEL: Liu_Coral_14.86_-48.24
+# TYPE: Coral
+# SPECIES: Lepidisis
+# LOCATION: Central Atlantic seamounts (Liu et al. 2023)
+# LATITUDE: 14.86
+# LONGITUDE: -48.24
+# DEPTH_AS_STATED: -1455
+# DEPTH: -1455.0
+# SOURCE: Liu et al. (2023)
+# DOI: 10.1016/j.gca.2023.03.019
+#
+# DATE DELC14 DELC14UNC DELC14QC
+2012.8 50.06 3.27 0
+2010.1 48.57 3.26 0
+2004.6 58.46 3.29 0
+1999.8 61.11 3.29 0
+1995.1 69.16 3.32 0
+1990.3 64.98 3.30 0
+1983.3 64.50 3.30 0
+1977.0 25.43 3.18 0
+1964.1 -37.04 3.00 0
+1945.6 -59.18 2.94 0
+1922.6 -56.85 2.94 0
+1902.5 -54.10 2.94 0

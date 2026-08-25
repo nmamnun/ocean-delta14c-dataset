@@ -1,0 +1,28 @@
+# REFERENCE: Edge DC, Wanamaker AD, Staisch LM, Reynolds DJ, Holmes KL. A Modern Multicentennial Record of Radiocarbon Variability from an Exactly Dated Bivalve Chronology at the Tree Nob Site (Alaska Coastal Current). Radiocarbon. 2022;64(5):1201-1216.
+# LABEL: Edge_Bivalve_54.254_-130.858
+# TYPE: Bivalve
+# SPECIES: Paneopea generosa
+# LOCATION: Tree Nob Islands, northeast Pacific, Canada
+# LATITUDE: 54.254
+# LONGITUDE: -130.858
+# DEPTH_AS_STATED: -10
+# DEPTH: -10.0
+# SOURCE: Edge et al. (2022)
+# DOI: 10.1017/RDC.2022.83
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1915.0 -97.69 1.91 0
+1907.0 -93.9 1.91 0
+1897.0 -97.03 1.81 0
+1847.0 -91.96 1.82 0
+1837.0 -93.59 1.82 0
+1834.0 -96.41 1.93 0
+1807.0 -101.7 2.03 0
+1797.0 -96.63 1.94 0
+1789.0 -98.92 1.84 0
+1787.0 -94.73 1.94 0
+1766.0 -96.72 1.84 0
+1759.5 -93.76 8.19 0
+1749.5 -94.3 3.07 0
+1739.5 -95.87 1.85 0
+1729.5 -90.05 1.95 0

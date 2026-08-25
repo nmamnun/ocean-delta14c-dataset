@@ -1,0 +1,18 @@
+# REFERENCE: Druffel E.R.M.. Pulses of Rapid Ventilation in the North Atlantic Surface Ocean During the Past Century. Science. 1997;275(5305):1454-1457.
+# LABEL: Druffel_Coral_24.95_-80.55
+# TYPE: Coral
+# SPECIES: Diploria strigosa
+# LOCATION: Rocks Reef, Florida Keys, USA
+# LATITUDE: 24.95
+# LONGITUDE: -80.55
+# DEPTH_AS_STATED: -5
+# DEPTH: -5.0
+# SOURCE: Druffel (1997)
+# DOI: 10.1126/science.275.5305.1454
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1955.0 -55.8 2.3 0
+1953.0 -63.6 3.0 0
+1950.0 -56.4 2.7 0
+1945.0 -56.8 2.8 0
+1940.0 -56.1 2.5 0

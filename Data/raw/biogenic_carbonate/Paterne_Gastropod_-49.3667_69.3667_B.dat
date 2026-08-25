@@ -1,0 +1,14 @@
+# REFERENCE: Paterne M., Michel E., Héros V.. Variability of marine 14C reservoir ages in the Southern Ocean highlighting circulation changes between 1910 and 1950. Earth and Planetary Science Letters. 2019;511:99-104.
+# LABEL: Paterne_Gastropod_-49.3667_69.3667_B
+# TYPE: Gastropod
+# SPECIES: Nacella kerguelensis
+# LOCATION: Kerguelen Island, Southern Ocean
+# LATITUDE: -49.3667
+# LONGITUDE: 69.3667
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Paterne et al. (2019)
+# DOI: 10.1016/j.epsl.2019.01.029
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1931.0 -108.2 3.2 0

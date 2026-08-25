@@ -1,0 +1,42 @@
+# REFERENCE: Lee J., Eltgroth S.F., Boyle E.A., Adkins J.F.. The transfer of bomb radiocarbon and anthropogenic lead to the deep North Atlantic Ocean observed from a deep sea coral. Earth and Planetary Science Letters. 2017;458:223-232.
+# LABEL: Lee_Coral_32.9_-64.7
+# TYPE: Coral
+# SPECIES: Enallopsammia rostrata
+# LOCATION: Bermuda, North Atlantic
+# LATITUDE: 32.9
+# LONGITUDE: -64.7
+# DEPTH_AS_STATED: -1410
+# DEPTH: -1410.0
+# SOURCE: Lee et al. (2017)
+# DOI: 10.1016/j.epsl.2016.10.049
+# NOTE: Synthesis compilation starts at 1700 AD; Lee et al. Age-1 samples before 1700 omitted below.
+# NOTE: 1708 AD (26.34-26.54 mm): two AMS replicates averaged (-86.8±4.6 and -89.1±4.5 → -88.0±3.2).
+#
+# DATE DELC14 DELC14UNC DELC14QC
+# 1441.0 -90.3 3.4 0
+# 1441.0 -85.2 3.4 0
+# 1441.0 -86.9 3.4 0
+# 1628.0 -84.8 4.6 0
+# 1628.0 -89.4 3.4 0
+2001.0 -44.4 4.8 0
+2001.0 -37.8 4.8 0
+2001.0 -39.6 3.6 0
+1999.0 -35.8 4.8 0
+1995.0 -41.3 3.6 0
+1990.0 -50.8 4.7 0
+1983.0 -73.9 4.6 0
+1980.0 -77.0 5.8 0
+1971.0 -80.0 5.7 0
+1959.0 -79.9 4.6 0
+1956.0 -80.1 4.6 0
+1949.0 -81.6 4.6 0
+1944.0 -81.0 4.6 0
+1936.0 -82.5 4.6 0
+1928.0 -76.5 4.6 0
+1914.0 -81.2 3.4 0
+1906.0 -86.6 4.6 0
+1901.0 -76.3 3.5 0
+1898.0 -78.9 4.6 0
+# 1708.0 -86.8 4.6 0
+# 1708.0 -89.1 4.5 0
+1708.0 -88.0 3.2 0

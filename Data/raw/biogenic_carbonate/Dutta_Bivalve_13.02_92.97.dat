@@ -1,0 +1,14 @@
+# REFERENCE: Dutta K., Bhushan R., Somayajulu B.L.K.. ΔR Correction Values for the Northern Indian Ocean. Radiocarbon. 2001;43(2A):483-488.
+# LABEL: Dutta_Bivalve_13.02_92.97
+# TYPE: Bivalve
+# SPECIES: Asaphis deflavata
+# LOCATION: Steward Sound, Andaman Islands, India
+# LATITUDE: 13.02
+# LONGITUDE: 92.97
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Dutta et al. (2001)
+# DOI: 10.1017/S0033822200038376
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1935.0 -55.0 4.0 0

@@ -1,0 +1,19 @@
+# REFERENCE: Wagner A.J., Guilderson T.P., Slowey N.C., Cole J.E.. Pre-Bomb Surface Water Radiocarbon of the Gulf of Mexico and Caribbean as Recorded in Hermatypic Corals. Radiocarbon. 2009;51(3):947-954.
+# LABEL: Wagner_Coral_10.53_-65.21
+# TYPE: Coral
+# SPECIES: Montastraea  faveolata
+# LOCATION: Isla Tortuga, Venezuela, Caribbean
+# LATITUDE: 10.53
+# LONGITUDE: -65.21
+# DEPTH_AS_STATED: -2
+# DEPTH: -2.0
+# SOURCE: Wagner et al. (2009)
+# DOI: 10.1017/S0033822200034020
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1951.5 -53.2 2.4 0
+1950.5 -53.2 2.6 0
+1949.5 -55.7 2.8 0
+1947.5 -52.5 3.0 0
+1946.5 -51.4 2.9 0
+1945.5 -56.0 2.9 0

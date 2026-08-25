@@ -1,0 +1,14 @@
+# REFERENCE: Southon J., Kashgarian M., Fontugne M., Metivier B., W-S Yim W.. Marine Reservoir Corrections for the Indian Ocean and Southeast Asia. Radiocarbon. 2002;44(1):167-180.
+# LABEL: Southon_Gastropod_22.2_114.2_C
+# TYPE: Gastropod
+# SPECIES: Siphonaria japonica
+# LOCATION: Ap Lei Chau, Hong Kong SAR
+# LATITUDE: 22.2
+# LONGITUDE: 114.2
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Southon et al. (2002)
+# DOI: 10.1017/S0033822200064778
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1959.0 -30.9 4.5 0

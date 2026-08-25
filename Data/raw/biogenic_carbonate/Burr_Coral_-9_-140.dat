@@ -1,0 +1,39 @@
+# REFERENCE: Burr G.S., Beck J.W., Corrège T., Cabioch G., Taylor F.W., Donahue D.J.. Modern and Pleistocene Reservoir Ages Inferred from South Pacific Corals. Radiocarbon. 2009;51(1):319-335.
+# LABEL: Burr_Coral_-9_-140
+# TYPE: Coral
+# SPECIES: Porites sp.
+# LOCATION: Marquesas Islands, French Polynesia
+# LATITUDE: -9.0
+# LONGITUDE: -140.0
+# DEPTH_AS_STATED: near surface
+# DEPTH: -5.0
+# SOURCE: Burr et al. (2009)
+# DOI: 10.1017/S0033822200033853
+#
+# DATE DELC14 DELC14UNC DELC14QC
+1955.5 -55.5 4.9 0
+1955.0 -70.6 4.9 0
+1954.5 -68.7 7.0 0
+1954.2 -64.2 5.1 0
+1953.5 -55.7 4.8 0
+1952.8 -72.3 4.9 0
+1952.4 -62.8 4.5 0
+1951.8 -63.2 4.6 0
+1951.3 -67.1 4.5 0
+1950.8 -62.6 4.6 0
+1950.3 -69.8 5.1 0
+1949.8 -57.1 4.6 0
+1949.3 -65.9 4.5 0
+1948.8 -63.6 4.4 0
+1948.3 -53.2 4.4 0
+1947.8 -71.4 6.0 0
+1947.3 -60.8 4.5 0
+1946.3 -58.2 4.5 0
+1945.8 -70.4 4.7 0
+1945.3 -61.6 4.5 0
+1944.9 -60.6 3.2 0
+1944.4 -59.1 4.5 0
+1943.9 -56.4 4.5 0
+1943.4 -53.2 4.3 0
+1943.0 -62.2 4.5 0
+1942.5 -59.0 4.9 0
